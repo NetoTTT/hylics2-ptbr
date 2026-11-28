@@ -1,0 +1,10 @@
+This license covers the mod's own source code, tools and translation work.
+
+Hylics 2, its original text, characters, artwork and names are (c) Mason
+Lindroth and are NOT covered by this license. The original English strings in
+traducao/ptbr.txt, and the game sprites used in capa.png and in the handwritten
+textures, are included only as required to make the translation work. You need
+to own a copy of Hylics 2 to use this mod.
+
+The release package bundles BepInEx (LGPL-2.1) and HarmonyX (MIT), which keep
+their own licenses: https://github.com/BepInEx/BepInEx

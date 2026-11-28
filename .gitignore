@@ -1,0 +1,7 @@
+bin/
+obj/
+__pycache__/
+*.xlsx
+work/
+nao_traduzidos.txt
+teste*/

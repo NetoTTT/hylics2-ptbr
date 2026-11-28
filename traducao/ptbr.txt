@@ -1,0 +1,1018 @@
+Slain	Abatido
+Trying battle action	Tentando ação de batalha
+Exit battle and proceed to Afterlife?	Sair da batalha e seguir para o Além?
+No	Não
+Yes	Sim
+...but no-one arrived.	...mas ninguém apareceu.
+Battle	Batalha
+Use the MOUSE to control the input customization menu.	Use o MOUSE para controlar o menu de personalização de controles.
+Confer with Old Wayne to determine your task.	Fale com o Velho Wayne para descobrir sua tarefa.
+Your foes assemble.	Seus inimigos se reúnem.
+r:^Slap\ granted\ (.*?)$	O tapa concedeu $1
+Quit Hylics 2?	Sair de Hylics 2?
+BRIDGE KEY is required.	É preciso a BRIDGE KEY.
+Failed To Find Bridge!	Ponte não encontrada!
+Bridge event happen!	Evento da ponte aconteceu!
+r:^(.*?)Hylics\ 2\#<size\nv36b\nDeveloped\ by\ Mason\ Lindroth\nMusic\ by\ Chuck\ Salamone\n\&\ Mason\ Lindroth\nAll\ Rights\ Reserved\.\n\n\n(.*?)Fonts\ licensed\ via\ OFL\.\ https://scripts\.sil\.org/OFL\ \#<size\n(.*?)The\ OFL\ license\ applies\ only\ to\ the\ fonts\ mentioned\ below\.\ Hylics\ 2\ is\ explicitly\ not\ licensed\ via\ OFL,\ and\ is\ not\ free\ or\ open\ source\ software\.\#<size\n\n(.*?)Bangers\ \(c\)\ 2012,\ Vernon\ Adams\nOswald\ \(c\)\ 2012,\ Vernon\ Adams\nLibre\ Baskerville\ c\)\ 2012,\ Pablo\ Impallari\ \&\ Rodrigo\ Fuenzalida\nHeadland\ \(c\)\ 2011\ by\ Sorkin\ Type\ Co\nFredoka\ \(c\)\ 2011,\ Milena\ Brandao\nMontserrat\ \(c\)\ 2011\ The\ Montserrat\ Project\ Authors\#<size\n$	$1Hylics 2#<size\nv36b\nDesenvolvido por Mason Lindroth\nMúsica de Chuck Salamone\n& Mason Lindroth\nTodos os direitos reservados.\n\n\n$2Fontes licenciadas via OFL. https://scripts.sil.org/OFL #<size\n$3A licença OFL se aplica apenas às fontes mencionadas abaixo. Hylics 2 explicitamente não é licenciado via OFL e não é software livre nem de código aberto.#<size\n\n$2Bangers (c) 2012, Vernon Adams\nOswald (c) 2012, Vernon Adams\nLibre Baskerville c) 2012, Pablo Impallari & Rodrigo Fuenzalida\nHeadland (c) 2011 by Sorkin Type Co\nFredoka (c) 2011, Milena Brandao\nMontserrat (c) 2011 The Montserrat Project Authors#<size\n
+Get replacement Bridge Key?	Pegar outra Bridge Key?
+Got Bridge Key\n	Pegou Bridge Key\n
+-Control Summary-\n\nWASD/Arrows - Movement\nSpacebar - Jump. Hold for Glide\nJ/E - Dodge. Hold for Air-dash\nL/LeftShift - Hold to Run\nI/F - Slap\nK/Enter - Interact/Land Airship\nQ - Open Menu\nEsc - Back/Close menu	-Resumo dos Controles-\n\nWASD/Setas - Movimento\nEspaço - Pular. Segure para Planar\nJ/E - Esquivar. Segure para Impulso Aéreo\nL/Shift Esq. - Segure para Correr\nI/F - Tapa\nK/Enter - Interagir/Pousar Aeronave\nQ - Abrir Menu\nEsc - Voltar/Fechar menu
+Select Input to Change	Selecione o comando a alterar
+Exit control customization	Sair da personalização de controles
+Restore default controls	Restaurar controles padrão
+r:^(.*?)Up\#<color\ is\ (.*?)\ (.*?)\#<color$	$1Cima#<color é $2 $3#<color
+r:^(.*?)Down\#<color\ is\ (.*?)\ (.*?)\#<color$	$1Baixo#<color é $2 $3#<color
+r:^(.*?)Left\#<color\ is\ (.*?)(.*?)\#<color$	$1Esquerda#<color é $2$3#<color
+r:^(.*?)Right\#<color\ is\ (.*?)(.*?)\#<color$	$1Direita#<color é $2$3#<color
+r:^(.*?)Run\#<color\ is\ (.*?)(.*?)\#<color$	$1Correr#<color é $2$3#<color
+r:^(.*?)Jump\#<color\ is\ (.*?)(.*?)\#<color$	$1Pular#<color é $2$3#<color
+r:^(.*?)Dodge\#<color\ is\ (.*?)(.*?)\#<color$	$1Esquivar#<color é $2$3#<color
+r:^(.*?)Slap\#<color\ is\ (.*?)(.*?)\#<color$	$1Tapa#<color é $2$3#<color
+r:^(.*?)Accept\#<color\ is\ (.*?)(.*?)\#<color$	$1Aceitar#<color é $2$3#<color
+r:^(.*?)Menu\#<color\ is\ (.*?)(.*?)\#<color$	$1Menu#<color é $2$3#<color
+r:^(.*?)Cancel\#<color\ is\ (.*?)(.*?)\#<color$	$1Cancelar#<color é $2$3#<color
+r:^(.*?)Zoom\ Out\#<color\ is\ (.*?)(.*?)\#<color$	$1Menos Zoom#<color é $2$3#<color
+r:^(.*?)Zoom\ In\#<color\ is\ (.*?)(.*?)\#<color$	$1Mais Zoom#<color é $2$3#<color
+Jump	Pular
+Run	Correr
+Slap	Tapa
+Accept	Confirmar
+Cancel	Cancelar
+r:^Press\ desired\ input\ for\ (.*?)\.\nDo\ not\ press\ left\ mouse\ button\.$	Pressione o comando desejado para $1.\nNão pressione o botão esquerdo do mouse.
+Dodge	Esquivar
+Input changed.	Comando alterado.
+Numeric keys 5,6,7,8,9 are reserved for fallback menu controls and cannot be reassigned.	As teclas numéricas 5,6,7,8,9 são reservadas para os controles de menu alternativos e não podem ser reatribuídas.
+Unexpected variable! Resetting controls.	Variável inesperada! Redefinindo controles.
+Press Accept or 7 to continue.\nDo not press left mouse button.	Pressione Aceitar ou 7 para continuar.\nNão pressione o botão esquerdo do mouse.
+Default Inputs Restored.	Comandos padrão restaurados.
+Restore default inputs? Customizations will be lost.	Restaurar comandos padrão? As personalizações serão perdidas.
+r:^(.*?)\#text\.boldFallback\ Controls\#<style\#<color\n5\ \-\ Up\n6\ \-\ Down\n7\ \-\ Accept\n8\ \-\ Cancel\n9\ \-\ Menu$	$1#text.boldControles Alternativos#<style#<color\n5 - Cima\n6 - Baixo\n7 - Aceitar\n8 - Cancelar\n9 - Menu
+Mouse input is not supported. Mouse buttons cannot be assigned.	Entrada de mouse não é suportada. Botões do mouse não podem ser atribuídos.
+Please note:\nLeft Joystick is assigned to movement.\nOther analog inputs are not implemented.	Observação:\nO analógico esquerdo está atribuído ao movimento.\nOutras entradas analógicas não foram implementadas.
+Select Graphics Quality	Selecione a qualidade gráfica
+Maximum	Máxima
+Medium	Média
+Low	Baixa
+Who will use muscle applique?	Quem vai usar o muscle applique?
+No-one	Ninguém
+How many will you use?	Quantos você vai usar?
+One	Um
+All	Todos
+None\n	Nenhum\n
+Muscle applique cannot be used in this area.	O muscle applique não pode ser usado nesta área.
+Yellow	Amarelo
+Blue	Azul
+Red	Vermelho
+Invisible	Invisível
+Pink	Rosa
+Green	Verde
+Translucent White	Branco Translúcido
+Solid Black	Preto Sólido
+None	Nenhum
+Pause	Pausar
+Seven	Sete
+Eight	Oito
+Nine	Nove
+Zoom Out	Diminuir Zoom
+Zoom In	Aumentar Zoom
+Three	Três
+Four	Quatro
+New	Novo
+r:^(.*?)\n(.*?)\n\nTasks\n(.*?)\n\nRewards\n(.*?)$	$1\n$2\n\nTarefas\n$3\n\nRecompensas\n$4
+r:^(.*?)\ added$	$1 adicionado
+r:^(.*?)\ inactivated$	$1 desativado
+r:^(.*?)\ activated$	$1 ativado
+r:^(.*?)\ finished$	$1 concluído
+r:^(.*?)\ failed$	$1 falhou
+r:^(.*?)\ joines\ the\ group\.$	$1 entra no grupo.
+r:^(.*?)\ leaves\ the\ group\.$	$1 sai do grupo.
+Retry	Tentar de novo
+Load	Carregar
+Exit	Sair
+r:^(.*?)\ and\ friends$	$1 e amigos
+r:^(.*?)\ uses\ (.*?)\ on\ (.*?)\.$	$1 usa $2 em $3.
+r:^(.*?)\ casts\ (.*?)\.$	$1 lança $2.
+r:^(.*?)\ cancels\ casting\ (.*?)\.$	$1 cancela o lançamento de $2.
+r:^(.*?)\ defends\ himself\.$	$1 se defende.
+r:^(.*?)\ tries\ to\ escape\.$	$1 tenta fugir.
+r:^(.*?)\ dies\.$	$1 morre.
+r:^(.*?)\ does\ nothing\.$	$1 não faz nada.
+r:^(.*?)\ is\ exchanged\ for\ (.*?)\.$	$1 é trocado por $2.
+r:^(.*?)\ joins\ the\ battle\.$	$1 entra na batalha.
+r:^(.*?)\ moves\.$	$1 se move.
+r:^(.*?)\ learns\ (.*?)\.$	$1 aprende $2.
+r:^(.*?)\ learns\ (.*?)$	$1 aprende $2
+r:^(.*?)\ learn\ (.*?)$	$1 aprendem $2
+r:^(.*?)\ updated\.$	$1 atualizado.
+r:^(.*?)\ forgets\ (.*?)\.$	$1 esquece $2.
+r:^(.*?)\ forget\ (.*?)$	$1 esquecem $2
+r:^(.*?)\ (.*?)\ set\ to\ (.*?)\.$	$1: $2 definido para $3.
+r:^(.*?)\ added\ to\ (.*?)\.$	$1 aplicado em $2.
+r:^(.*?)\ renewed\ on\ (.*?)\.$	$1 renovado em $2.
+r:^(.*?)\ removed\ from\ (.*?)\.$	$1 removido de $2.
+r:^(.*?)\ reaches\ level\ (.*?)\.$	$1 alcança o nível $2.
+r:^(.*?)\ reaches\ class\ level\ (.*?)\.$	$1 alcança o nível de classe $2.
+r:^(.*?)\ (.*?)\ reaches\ level\ (.*?)\.$	$1: $2 alcança o nível $3.
+r:^(.*?)\ finds\ (.*?)\ \((.*?)\)\.$	$1 encontra $2 ($3).
+r:^(.*?)\ drops\ (.*?)\ \((.*?)\)\.$	$1 deixa cair $2 ($3).
+r:^(.*?)'s\ (.*?)\ increased\ to\ (.*?)\.$	$1: $2 aumentou para $3.
+r:^(.*?)'s\ (.*?)\ dropped\ to\ (.*?)\.$	$1: $2 caiu para $3.
+r:^(.*?)'s\ (.*?)\ is\ outworn\.$	$1: $2 se desgastou.
+r:^(.*?)\ \((.*?)\)\ added\.$	$1 ($2) adicionado.
+r:^(.*?)\ \((.*?)\)\ removed\.$	$1 ($2) removido.
+r:^'(.*?)'\ added\.$	'$1' adicionado.
+r:^'(.*?)'\ removed\.$	'$1' removido.
+r:^'(.*?)'\ is\ inactive\.$	'$1' está inativo.
+r:^'(.*?)'\ is\ active\.$	'$1' está ativo.
+r:^'(.*?)'\ finished\.$	'$1' concluído.
+r:^'(.*?)'\ failed\.$	'$1' falhou.
+r:^Task\ '(.*?)'\ removed\.$	Tarefa '$1' removida.
+r:^Task\ '(.*?)'\ added\.$	Tarefa '$1' adicionada.
+r:^Task\ '(.*?)'\ finished\.$	Tarefa '$1' concluída.
+r:^Task\ '(.*?)'\ failed\.$	Tarefa '$1' falhou.
+r:^(.*?)\ started\ researching\ (.*?)\.$	$1 começou a pesquisar $2.
+r:^(.*?)\ canceled\ researching\ (.*?)\.$	$1 cancelou a pesquisa de $2.
+r:^(.*?)\ finished\ researching\ (.*?)\.$	$1 terminou de pesquisar $2.
+r:^(.*?)\ joins\ the\ group\.$	$1 entra no grupo.
+House	Casa
+Worldmap	Mapa-múndi
+Afterlife	Além
+Title	Título
+Hylics 1 Boss Theme	Tema de Chefe do Hylics 1
+Element	Elemento
+Abasement	Rebaixamento
+Brain	Cérebro
+Hot	Quente
+Mysterious	Misterioso
+Max Values	Valores Máximos
+Displayed Statuses	Status Exibidos
+POWER	PODER
+SPEED	VELOCIDADE
+Attacks	Ataques
+Support	Suporte
+Passive	Passivas
+Other	Outros
+ATTACK	ATAQUE
+Capture	Capturar
+Restores 1/3rd of FLESH and grants DEFENDING status.	Restaura 1/3 da FLESH e concede o status DEFENDENDO.
+counters with SLEEP SPORES	contra-ataca com ESPOROS DO SONO
+r:^Inflicts\ DISSOLUTE\ status\ on\ target,\ reducing\ its\nPOWER\ by\ 20(.*?),\ and\ damaging\ FLESH\ over\ time\.\nLasts\ 3\ turns\.$	Inflige o status DISSOLUTO no alvo, reduzindo seu\nPODER em 20$1 e causando dano à FLESH ao longo do tempo.\nDura 3 turnos.
+expends its REACTIVE SHIELD	gasta seu REACTIVE SHIELD
+The target is afflicted with BURNING for 2 turns,\ncausing recurring FLESH damage and reducing FLESH gain.	O alvo fica QUEIMANDO por 2 turnos,\nsofrendo dano recorrente à FLESH e ganhando menos FLESH.
+The target becomes vulnerable	O alvo fica vulnerável
+r:^Deals\ 80(.*?)\ normal\ damage\ to\ all\ enemies\.\nIf\ CHARGED,\ two\ additional\ attacks\ are\ made\ against\ random\ enemies\.$	Causa 80$1 do dano normal a todos os inimigos.\nSe CARREGADO, faz dois ataques adicionais contra inimigos aleatórios.
+Damages and inflicts LAGGING on target for 3 turns, causing it to act last and SLEEP when the effect expires normally.\nBosses can't be SLEEP'd.	Causa dano e inflige LENTO no alvo por 3 turnos, fazendo-o agir por último e cair no SONO quando o efeito expira normalmente.\nChefes não podem ser adormecidos.
+Target ally becomes immune to negative statuses, for 3 turns.\nIneffective against STUNNED status.	O aliado alvo fica imune a status negativos por 3 turnos.\nIneficaz contra o status ATORDOADO.
+Heals ally and applies FOAMED, which increases max FLESH and removes BURNING and LEAKING.	Cura o aliado e aplica ESPUMADO, que aumenta a FLESH máxima e remove QUEIMANDO e VAZANDO.
+Inflicts LEAKING status on target and user.	Inflige o status VAZANDO no alvo e no usuário.
+Adds disso?	Adiciona disso?
+Removes negative statuses from ally, or\nremoves positive statuses from enemy.\nNo effect on "Fast" or "Angry" status.	Remove status negativos do aliado, ou\nremove status positivos do inimigo.\nSem efeito nos status "Rápido" ou "Bravo".
+r:^Deals\ 175(.*?)\ as\ much\ damage\ as\ a\ basic\ attack\.\nUser\ is\ stunned\ for\ 1\ turn\.$	Causa 175$1 do dano de um ataque básico.\nO usuário fica atordoado por 1 turno.
+User's negative statuses are applied to all enemies.	Os status negativos do usuário são aplicados a todos os inimigos.
+enemy charge up.	o inimigo carrega.
+r:^(.*?)\ deploys\ (.*?)$	$1 posiciona $2
+reflexively SUMMONS MINIONS	INVOCA LACAIOS por reflexo
+peptide ATTACK	ATAQUE peptídico
+Grants CHARGED status. Integral abilities, DISSOLUTION, FOAM ARMOR, et al, gain enhancements.	Concede o status CARREGADO. Habilidades integrais, DISSOLUTION, FOAM ARMOR etc. recebem melhorias.
+Removes all status effects from target.\nDeals 1/2 normal attack damage per effect removed.	Remove todos os efeitos de status do alvo.\nCausa 1/2 do dano de ataque normal por efeito removido.
+User must be CHARGED. Damages all enemies. Damage is multiplied by your crew's current WILL/100. Crew's WILL is depleted.	O usuário precisa estar CARREGADO. Causa dano a todos os inimigos. O dano é multiplicado pela WILL atual da equipe/100. A WILL da equipe se esgota.
+Additional attack.	Ataque adicional.
+counters with ALLOTROPE	contra-ataca com ALÓTROPO
+Proceed immediately to afterlife.	Siga imediatamente para o Além.
+POISONED	ENVENENADO
+BLIND	CEGO
+PARALYZED	PARALISADO
+Multi-turn stun.	Atordoamento de vários turnos.
+SLEEPING	DORMINDO
+DISSOLUTE	DISSOLUTO
+r:^The\ target's\ POWER\ is\ reduced\ by\ 20(.*?)\.\nThe\ target\ loses\ a\ little\ FLESH\ over\ time\.\nLasts\ 4\ turns\.$	O PODER do alvo é reduzido em 20$1.\nO alvo perde um pouco de FLESH ao longo do tempo.\nDura 4 turnos.
+ANGRY	BRAVO
+ENRAGED	ENFURECIDO
+CAFFEINATED	CAFEINADO
+DEFENDING	DEFENDENDO
+HIDING	ESCONDIDO
+INVIOLABLE	INVIOLÁVEL
+BURNING	QUEIMANDO
+r:^Reduces\ flesh\ by\ 5(.*?)\ of\ total\ at\ the\ end\ of\ each\ turn\ and\ halves\ healing\ received,\ for\ 2\ turns\.$	Reduz a flesh em 5$1 do total no fim de cada turno e corta pela metade a cura recebida, por 2 turnos.
+..., then character is inflicted with SLEEP and DISSOLUTE.	..., e então o personagem fica com SONO e DISSOLUTO.
+Deprecated?	Obsoleto?
+VULNERABLE	VULNERÁVEL
+Guard is set to 0.5	Guarda definida em 0.5
+LAGGING	LENTO
+Move slowly for 3 turns, then sleep.	Move-se devagar por 3 turnos, depois adormece.
+CONVERTING	CONVERTENDO
+CLEAN	LIMPO
+LEAKING	VAZANDO
+INSULATED	ISOLADO
+FOAMED	ESPUMADO
+FURIOUS	FURIOSO
+CONFUSED	CONFUSO
+SLAP	TAPA
+WILL BONUS	BÔNUS DE WILL
+Speed +10.\nMax WILL +20\nLasts 1 turn.	VELOCIDADE +10.\nWILL máx. +20\nDura 1 turno.
+DEAD	MORTO
+Dead Dead.	Morto Morto.
+STUNNED	ATORDOADO
+Disable action for 1 turn.	Desativa ação por 1 turno.
+WRAPPED	EMBRULHADO
+CHARGED	CARREGADO
+REGENERATING	REGENERANDO
+uhhhh what is the point of this?	ééééé qual é o sentido disso?
+FAST	RÁPIDO
+INDISPOSED	INDISPOSTO
+Disable action	Desativa ação
+Over time, the creature loses flesh and temporarily loses might.\nDeprecated?	Com o tempo, a criatura perde flesh e perde força temporariamente.\nObsoleto?
+PERMA-CAFF	PERMA-CAF
+Sage Glove Power - hidden	Poder da Luva do Sábio - oculto
+PERMA-BURN	PERMA-QUEIM
+r:^Reduces\ flesh\ by\ 5(.*?)\ of\ total\ at\ the\ end\ of\ each\ turn\ and\ halves\ healing\ received$	Reduz a flesh em 5$1 do total ao fim de cada turno e reduz à metade a cura recebida
+CURSED	AMALDIÇOADO
+deprecated	obsoleto
+SQUEEZED	ESPREMIDO
+DISCORPORATING	DESCORPORIFICANDO
+r:^The\ target's\ POWER\ is\ reduced\ by\ 30(.*?)\.\nThe\ target\ loses\ FLESH\ over\ time\.\nLasts\ 1\ turn\.$	O PODER do alvo é reduzido em 30$1.\nO alvo perde FLESH com o tempo.\nDura 1 turno.
+r:^You\ found\ (.*?)$	Você encontrou $1
+r:^You\ found\ (.*?)\ (.*?)$	Você encontrou $1 $2
+Ummmmm, uhhhh....	Hmmmmm, ééé....
+It is empty.	Está vazio.
+r:^(.*?)\n(.*?)\n\nIngredient\n(.*?)\n\nOutcome\n(.*?)$	$1\n$2\n\nIngrediente\n$3\n\nResultado\n$4
+Inventory full	Inventário cheio
+r:^(.*?)\ \((.*?)\)\ added$	$1 ($2) adicionado
+r:^(.*?)\ \((.*?)\)\ removed$	$1 ($2) removido
+r:^(.*?)\ learned$	$1 aprendido
+r:^(.*?)\ forgotten$	$1 esquecido
+r:^(.*?)'s\ (.*?)\ durability\ increased\ to\ (.*?)\.$	Durabilidade de $2 de $1 subiu para $3.
+r:^(.*?)'s\ (.*?)\ durability\ dropped\ to\ (.*?)\.$	Durabilidade de $2 de $1 caiu para $3.
+r:^(.*?)\ learned\ (.*?)$	$1 aprendeu $2
+r:^(.*?)\ forgot\ (.*?)$	$1 esqueceu $2
+r:^(.*?)\ learned\ (.*?)\.$	$1 aprendeu $2.
+r:^(.*?)\ forgot\ (.*?)\.$	$1 esqueceu $2.
+Potions	Poções
+Scrolls	Pergaminhos
+Special Items	Itens Especiais
+Weapons	Armas
+Gear	Equipamento
+Bones	Ossos
+Description of money	Descrição do dinheiro
+This berry's target regains 40 FLESH and 40 WILL and becomes POISONED.	O alvo desta frutinha recupera 40 de FLESH e 40 de WILL e fica ENVENENADO.
+Thingies	Coisinhas
+This is the description text of thingies.	Este é o texto de descrição das coisinhas.
+r:^Restores\ 65(.*?)\ of\ the\ target's\ FLESH\.\nRestores\ 25(.*?)\ of\ the\ target's\ WILL\.\nRemoves\ DISSOLUTE\ status\.$	Restaura 65$1 da FLESH do alvo.\nRestaura 25$1 da WILL do alvo.\nRemove o status DISSOLUTO.
+r:^This\ drink\ restores\ 50(.*?)\ of\ total\ WILL\.\ It\ prevents\ and\ negates\ SLEEP\ and\ LAGGING\.$	Esta bebida restaura 50$1 da WILL total. Previne e anula SONO e LENTO.
+Squeeze this sponge to revive a dead ally.	Esprema esta esponja para reviver um aliado morto.
+Permanently increases POWER by 1.	Aumenta o PODER em 1 permanentemente.
+Permanently increases WILL by 5.	Aumenta a WILL em 5 permanentemente.
+Empty	Vazio
+The residue of a poolman, now largely devoid of sentience.\nGrants MANIA status to the target, briefly increasing POWER and max WILL.\nSide effects follow.	O resíduo de um homem-poça, agora quase sem senciência.\nConcede MANIA ao alvo, aumentando brevemente o PODER e a WILL máx.\nSeguem-se efeitos colaterais.
+r:^The\ cupcake\ restores\ 50(.*?)\ of\ FLESH\.\nThe\ cupcake\ grants\ DEFENDING\ status\.$	O cupcake restaura 50$1 da FLESH.\nO cupcake concede o status DEFENDENDO.
+Removes POISONED, DISSOLUTE, and LEAK.\nRestores 40 FLESH.	Remove ENVENENADO, DISSOLUTO e VAZAMENTO.\nRestaura 40 de FLESH.
+r:^Key\ to\ a\ house\ in\ (.*?)\.$	Chave de uma casa em $1.
+Something for the machine.	Algo para a máquina.
+It's the battery for the drill rig. Deprecated key item.	É a bateria da sonda de perfuração. Item-chave obsoleto.
+r:^While\ airborne,\ press\ (.*?)(.*?)\#<color\ to\ air\-dash\.\ Hold\ (.*?)(.*?)\#<color\ to\ extend\ air\-dash\.$	No ar, aperte $1$2#<color para dar um impulso aéreo. Segure $1$2#<color para prolongar o impulso.
+If you become trapped, use this to return to a prior spawn point.	Se você ficar preso, use isto para voltar a um ponto de renascimento anterior.
+Enemy Cookie\n\nRemoves POISONED, DISSOLUTE, and LEAK.\nRestores 40 FLESH.	Enemy Cookie\n\nRemove ENVENENADO, DISSOLUTO e VAZAMENTO.\nRestaura 40 de FLESH.
+This is a key item.	Este é um item-chave.
+unknown TOWER KEY	TOWER KEY desconhecida
+JUICE restores 50 WILL and removes BURNING.	JUICE restaura 50 de WILL e remove QUEIMANDO.
+r:^Key\ to\ the\ airship\ dock\ at\ the\ top\ of\ (.*?)\.$	Chave da doca de aeronaves no alto de $1.
+Restores 75 FLESH.	Restaura 75 de FLESH.
+Seek cooler.	Procure o bebedouro.
+r:^Key\ to\ (.*?)'s\ jail\.$	Chave da cadeia de $1.
+It's a stick for pushing water.	É um bastão para empurrar água.
+Key to a device in Foglast.	Chave de um dispositivo em Foglast.
+A pushy solicitor dropped this amulet. It depicts the Beast of Foglast. DEPRECATED	Um vendedor insistente deixou cair este amuleto. Retrata a Fera de Foglast. OBSOLETO
+Restores 25 FLESH and applies long-lasting REGENERATING status.	Restaura 25 de FLESH e aplica o status REGENERANDO de longa duração.
+Key to a grotesque door in Hylemxylem.	Chave de uma porta grotesca em Hylemxylem.
+Key to Hylemxylem's final chamber.	Chave da câmara final de Hylemxylem.
+r:^Fully\ restores\ the\ crew's\ FLESH\.\nRestores\ 50(.*?)\ of\ the\ crew's\ WILL\.$	Restaura toda a FLESH da equipe.\nRestaura 50$1 da WILL da equipe.
+Too heavy to be used in tactical situations. Surely someone has a use for it.	Pesado demais para uso em situações táticas. Certamente alguém há de ter uso para isso.
+r:^Key\ to\ a\ tower\ in\ (.*?)'s\ edifice\.$	Chave de uma torre no edifício de $1.
+r:^(.*?)AIRSHIP\ CONTROLS:\nGo\ \-\ (.*?)(.*?)\#<color\ or\ (.*?)(.*?)\#<color\n\nEnter\ ship\ \-\ (.*?)(.*?)\#<color\nLand\*\ \-\ (.*?)(.*?)\#<color\n\*Landing\ is\ only\ possible\ on\ landing\ platforms!\nThe\ ship\ may\ be\ re\-summoned\ at\ the\ island\ north\-east\ of\ (.*?),\ reached\ via\ air\-dash\.\ \#<size$	$1CONTROLES DA AERONAVE:\nIr - $2$3#<color ou $2$5#<color\n\nEntrar na nave - $2$7#<color\nPousar* - $2$9#<color\n*Só é possível pousar em plataformas de pouso!\nA nave pode ser invocada de novo na ilha a nordeste de $10, alcançada com impulso aéreo. #<size
+Key to door in a maze deep underground.	Chave de uma porta num labirinto nas profundezas.
+r:^This\ drink\ restores\ 50(.*?)\ of\ total\ WILL\.\ It\ prevents\ and\ negates\ SLEEP\ and\ LAGGING\.\ Targets\ entire\ crew\.$	Esta bebida restaura 50$1 da WILL total. Previne e anula SONO e LENTO. Atinge a equipe inteira.
+MULTI-JUICE restores 75 WILL and removes BURNING. Targets entire crew.	MULTI-JUICE restaura 75 de WILL e remove QUEIMANDO. Atinge a equipe inteira.
+Restores 25 FLESH and applies long-lasting REGENERATING status. Targets entire group.	Restaura 25 de FLESH e aplica o status REGENERANDO de longa duração. Atinge o grupo inteiro.
+Squeeze this sponge to revive all dead allies.	Esprema esta esponja para reviver todos os aliados mortos.
+At the top of a massive monitor, give ANTENNAS to increase CHARGE's potency.	No alto de um monitor gigantesco, dê as ANTENAS para aumentar a potência da CARGA.
+r:^Key\ to\ an\ elevated\ house\ in\ (.*?)\.$	Chave de uma casa elevada em $1.
+BOTTOMLESS JUICE restores 100 WILL and removes BURNING. It is reusable.	BOTTOMLESS JUICE restaura 100 de WILL e remove QUEIMANDO. É reutilizável.
+In the presence of three tokens, the monitor of ancients shall power on.	Na presença de três tokens, o monitor dos antigos há de ligar.
+CLICKER for operating the TV in Foglast.	CLICKER para operar a TV em Foglast.
+unused?	sem uso?
+Glove:	Luva:
+Accessory:	Acessório:
+The wearer is afflicted with Vulnerability and Burning.\nPOWER +24	Quem usa fica Vulnerável e Queimando.\nPODER +24
+Standard gestural combat garb.\nPOWER +6	Traje padrão de combate gestual.\nPODER +6
+Mini brains improve reaction times.\nPOWER +7\nSPEED +50\nFLESH -10	Minicérebros melhoram o tempo de reação.\nPODER +7\nVELOCIDADE +50\nFLESH -10
+Weighty handwear, such as was deployed in the conflict at Amulom.\nPOWER +8\nSPEED -16\nFLESH +20	Luvas pesadas, como as empregadas no conflito de Amulom.\nPODER +8\nVELOCIDADE -16\nFLESH +20
+Combat pleather, good batch.\nPOWER +12\nSPEED +12\nFLESH +12	Couro sintético de combate, lote bom.\nPODER +12\nVELOCIDADE +12\nFLESH +12
+Today, the peptide bodkins are spoken of only in whispers.\nPOWER +16\nWILL +10\nFLESH -8\nNormal attacks inflict poison.	Hoje, dos punhais peptídicos só se fala aos sussurros.\nPODER +16\nWILL +10\nFLESH -8\nAtaques normais envenenam.
+Shoot your cuffs. Wait, not that far!\nPOWER +17\nSPEED +60	Ajeite os punhos. Opa, não tanto assim!\nPODER +17\nVELOCIDADE +60
+The people of Mocetul shun lathing, and for gloves rely on other processes.\nPOWER +18	O povo de Mocetul evita o torneamento e, para luvas, recorre a outros processos.\nPODER +18
+POWER +30	PODER +30
+The sages devised ever more efficient garbs.\nHalves WILL costs.\nPOWER +16\nSPEED + 16	Os sábios conceberam trajes cada vez mais eficientes.\nCorta pela metade os custos de WILL.\nPODER +16\nVELOCIDADE + 16
+Poncho from a long ago time.\nWILL +25	Poncho de um tempo muito antigo.\nWILL +25
+Standard uniform.\nFLESH +14	Uniforme padrão.\nFLESH +14
+These nondescript boots offer a modicum of protection.\nFLESH +8\nSPEED +6	Estas botas sem graça oferecem um mínimo de proteção.\nFLESH +8\nVELOCIDADE +6
+r:^WILL\ \+50\.\nDepletes\ Flesh\ by\ 5(.*?)\ each\ turn\.\nRestores\ Will\ by\ 10(.*?)\ each\ turn\.$	WILL +50.\nDrena 5$1 da Flesh a cada turno.\nRestaura 10$1 da Will a cada turno.
+Grants caffeinated status while equipped.\nFLESH -2	Concede o status cafeinado enquanto equipado.\nFLESH -2
+Yup, this is the debug item. You shouldnt see this. Not ever.	Pois é, este é o item de debug. Você não devia ver isto. Nunca.
+This poncho was made for ranching. Accordingly, it's resistant to Poison.\nFLESH +18\nSPEED +4	Este poncho foi feito para o rancho. Por isso, resiste a Veneno.\nFLESH +18\nVELOCIDADE +4
+Days like these you wish you had an organ fort.\nFLESH +35\nPOWER +3\nWILL +12	Em dias assim, bate a vontade de ter um forte de órgãos.\nFLESH +35\nPODER +3\nWILL +12
+Prevents SQUEEZED and DISSOLUTE status.\nFLESH +50\nWILL +50\nSPEED -25\n	Previne os status ESPREMIDO e DISSOLUTO.\nFLESH +50\nWILL +50\nVELOCIDADE -25\n
+r:^Reduces\ damage\ to\ wearer\ by\ 25(.*?)\.\nFLESH\ \+20$	Reduz em 25$1 o dano a quem usa.\nFLESH +20
+Removes/Prevents negative statuses.\nIneffectve against statuses from equipment.\nSPEED -50	Remove/Previne status negativos.\nIneficaz contra status de equipamentos.\nVELOCIDADE -50
+Yup	É
+Player	Jogador
+Enemies	Inimigos
+Allies	Aliados
+Player Class	Classe do Jogador
+Fighter	Lutador
+Jumper	Saltador
+Ally	Aliado
+Coutured	Couturado
+Truculent	Truculento
+Cave Cineast	Cineasta das Cavernas
+Feral Hydrostat	Hidrostato Feral
+Poolman	Homem-Poça
+Post Dog	Cão Postal
+Motor Hunter	Caçador Motorizado
+Road Fleam	Lanceta da Estrada
+Coiffed Stalker	Perseguidor Penteado
+Pluralist DEPRECATED	Pluralista OBSOLETO
+Squid	Lula
+Galliform	Galiforme
+Gibby Redivivus	Gibby Redivivo
+Poolman*	Homem-Poça*
+Hand of Moodbleen	Mão de Moodbleen
+Progeny	Progênie
+Lord Gibby	Lorde Gibby
+KING NAME\n	NOME DO REI\n
+TOWN NAME\n	NOME DA CIDADE\n
+Noncomfornist	Inconformista
+Foliated	Foliado
+Courtier	Cortesão
+Highway Fleam	Lanceta da Rodovia
+Jaded Mycetic	Mycetic Entediado
+Limber Truculent	Truculento Ágil
+Fierce Coutured	Couturado Feroz
+Disthlarn Moon	Lua Disthlarn
+Wandering Tyro	Tyro Errante
+Dark Tester	Testador Sombrio
+r:^(.*?)\ SNAP$	$1 ESTALO
+r:^(.*?)\ GESTURE$	$1 GESTO
+r:^(.*?)\ THING$	$1 COISA
+r:^(.*?)\ \ BRACE$	$1  GUARDA
+All Allies	Todos os Aliados
+All Enemies	Todos os Inimigos
+r:^(.*?)\ attacks$	$1 ataca
+r:^(.*?)\ does\ (.*?)$	$1 usa $2
+r:^(.*?)\ deploys\ (.*?)$	$1 aciona $2
+r:^(.*?)\ defends$	$1 se defende
+r:^(.*?)\ departs$	$1 se retira
+r:^(.*?)\ perishes$	$1 perece
+r:^(.*?)\ does\ nothing$	$1 não faz nada
+r:^(.*?)\ is\ exchanged\ for\ (.*?)$	$1 é trocado por $2
+r:^(.*?)\ joins\ the\ battle$	$1 entra na batalha
+r:^(.*?)\ moves$	$1 se move
+r:^(.*?)\ steals\ (.*?)$	$1 rouba $2
+r:^(.*?)\ fails\ to\ steal$	$1 não consegue roubar
+r:^(.*?)\ steals\ (.*?)\ money$	$1 rouba $2 de dinheiro
+r:^(.*?)\ fails\ to\ steal\ money$	$1 não consegue roubar dinheiro
+r:^(.*?)\ ENDED$	$1 CONCLUÍDO
+Miss	Errou
+Blocked	Bloqueado
+r:^(.*?)\ canceled!$	$1 cancelado!
+Escape	Fugir
+Defend	Defender
+End Turn	Encerrar Turno
+Move	Mover
+Rotate	Girar
+Examine	Examinar
+r:^You\ got\ (.*?)\ (.*?)\.$	Você obteve $1 $2.
+r:^You\ found\ (.*?)\ (.*?)\.$	Você encontrou $1 $2.
+r:^(.*?)\ got\ (.*?)\ (.*?)\.$	$1 obteve $2 $3.
+r:^(.*?)\ received\ (.*?)\ (.*?)\.$	$1 recebeu $2 $3.
+r:^(.*?)\ reached\ level\ (.*?)$	$1 chegou ao nível $2
+r:^(.*?)\ reached\ class\ level\ (.*?)!$	$1 chegou ao nível de classe $2!
+r:^(.*?)\ learned!$	$1 aprendido!
+No Range	Sem Alcance
+Range 1	Alcance 1
+Range 2	Alcance 2
+Range 3	Alcance 3
+Range 4	Alcance 4
+Range 5	Alcance 5
+Ok	OK
+CONTINUE	CONTINUAR
+NEW	NOVO
+LOAD	CARREGAR
+Language	Idioma
+Options	Opções
+About	Sobre
+Open URL	Abrir URL
+EXIT	SAIR
+INPUT	CONTROLES
+Exit the game?	Sair do jogo?
+STAY	FICAR
+r:^Autosave\ (.*?)$	Salvamento automático $1
+Autosave	Salvamento automático
+Select the save slot:	Escolha o espaço para salvar:
+Select the file to\nload:	Escolha o arquivo para\ncarregar:
+Save	Salvar
+r:^(.*?)\nTime:\ (.*?)$	$1\nTempo: $2
+r:^Empty\ (.*?)$	Vazio $1
+r:^Hit\ Chance:\ (.*?)1$	Chance de Acerto: $11
+r:^Critical\ Chance:\ (.*?)1$	Chance de Crítico: $11
+Back	Voltar
+Use	Usar
+Give	Dar
+Equip	Equipar
+Unequip	Desequipar
+Remove	Remover
+Drop	Descartar
+Level Up	Subiu de Nível
+Buy+Sell	Comprar+Vender
+r:^Price:\ (.*?)\n\ \ $	Preço: $1\n  
+Overview	Visão geral
+THINGS	COISAS
+Description of Inventory menu goes here	Descrição do menu de Inventário vai aqui
+GARBS	TRAJES
+Tighten up ya gird	Aperta esse cinto aí
+GESTURES	GESTOS
+Show thine abilities.	Mostra tuas habilidades.
+SAVE	SALVAR
+Save thy game.	Salva teu jogo.
+Load thy save.	Carrega teu save.
+Exit the game yo.	Sai do jogo aí.
+OPTIONS	OPÇÕES
+Equipment	Equipamento
+Abilities	Habilidades
+Inventory	Inventário
+r:^(.*?),\ Lvl\ (.*?)\.$	$1, Nv. $2.
+Item Inventory	Inventário de Itens
+Control Customization	Personalizar Controles
+Walk/Run Options	Opções de Andar/Correr
+Resolution & Fullscreen	Resolução e Tela Cheia
+Toggle Shadows	Alternar Sombras
+Toggle Clouds	Alternar Nuvens
+Graphics Quality	Qualidade Gráfica
+Toggle Indexed Color	Alternar Cor Indexada
+Toggle Landing Indicator	Alternar Indicador de Pouso
+Battle Difficulty	Dificuldade de Batalha
+Toggle VSync	Alternar VSync
+Credits	Créditos
+Close This Menu	Fechar Este Menu
+Interaction	Interação
+Loading	Carregando
+r:^You\ have\ \ \ \#inventory\n\nYou\ have\ (.*?)\ (.*?)\.$	Você tem   #inventory\n\nVocê tem $1 $2.
+r:^Purchase\ (.*?)\ for\ (.*?)\ (.*?)\?$	Comprar $1 por $2 $3?
+Sell	Vender
+Food Store	Loja de Comida
+Oh, erm, yes. Welcome.	Ah, hã, sim. Bem-vindo.
+Coffee Store	Loja de Café
+I make my own beans.	Eu mesmo faço meus grãos.
+Convenience Store	Loja de Conveniência
+how is it going?	e aí, tudo certo?
+Weapon Store	Loja de Armas
+Welcome to glove world.	Bem-vindo ao mundo das luvas.
+Sage Store	Loja do Sábio
+Select Battle Difficulty	Escolha a Dificuldade de Batalha
+r:^Easy:\ Damage\ to\ player\ reduced\ 35(.*?)\.\ Player's\ attacks\ are\ stronger\.$	Fácil: dano ao jogador reduzido em 35$1. Os ataques do jogador são mais fortes.
+r:^Hard:\ Damage\ to\ player\ increased\ 25(.*?)\.$	Difícil: dano ao jogador aumentado em 25$1.
+Battle Difficulty set to Easy	Dificuldade de Batalha: Fácil
+Battle Difficulty set to Normal	Dificuldade de Batalha: Normal
+Battle Difficulty set to Hard	Dificuldade de Batalha: Difícil
+Set Running Mode.	Definir modo de corrida.
+r:^(.*?)Keyboard\ Mode:\#<color\ Press\ assigned\ Run\ Button\ to\ toggle\ running\.$	$1Modo Teclado:#<color Aperte o botão de Correr para alternar a corrida.
+r:^(.*?)Joystick\ Mode:\#<color\ Run/Walk\ is\ toggled\ via\ analog\ joystick\ position\.\n\nIf\ using\ keyboard,\ this\ option\ may\ be\ used\ to\ set\ running\ to\ always\-on\.$	$1Modo Joystick:#<color Correr/Andar é alternado pela posição do analógico.\n\nNo teclado, esta opção deixa a corrida sempre ligada.
+Save and reload to complete running mode change.	Salve e recarregue para concluir a troca do modo de corrida.
+Run mode set.	Modo de corrida definido.
+Toggle walk/run automatically via analog joystick?	Alternar andar/correr automaticamente pelo analógico?
+No; only run via dedicated run key.	Não; correr só com a tecla de corrida.
+Joystick run mode set.	Modo de corrida por joystick definido.
+Toggle Cast Shadows	Alternar Projeção de Sombras
+On	Ligado
+Off	Desligado
+Select Shadow Quality	Escolha a Qualidade das Sombras
+Very High	Muito Alta
+High	Alta
+Set VSync\n(V-sync reduces screen tearing)	Ativar VSync\n(O V-sync reduz cortes na imagem)
+No V-Sync	Sem V-Sync
+Set Target Framerate\n(Option only available when V-Sync disabled)	Definir taxa de quadros alvo\n(Opção disponível só com V-Sync desativado)
+Select Resolution	Selecionar resolução
+Display mode	Modo de exibição
+Fullscreen	Tela cheia
+Windowed	Janela
+r:^Toggle\ Clouds\n(.*?)If\ enabled,\ clouds\ are\ visible\ while\ piloting\ the\ airship\.\#<size$	Mostrar nuvens\n$1Se ativado, as nuvens ficam visíveis enquanto você pilota a aeronave.#<size
+Display Landing Indicator under Wayne.	Mostrar indicador de pouso sob o Wayne.
+r:^You\ need\ (.*?)\.$	Você precisa de $1.
+r:^(.*?)\ is\ Sleeping$	$1 está dormindo
+r:^(.*?)\ is\ Indisposed$	$1 está indisposto
+doin it	mandando ver
+Return to last spawn point	Voltar ao último ponto de respawn
+Return to initial spawn point	Voltar ao ponto de respawn inicial
+Do nothing	Não fazer nada
+The initial spawn point is not accessible from this place.	O ponto de respawn inicial não está acessível daqui.
+Bathe	Banhar-se
+Your flesh and will are restored.	Sua flesh e sua will foram restauradas.
+You became clean.	Você ficou limpo.
+The stars forecast a flourishing of proscribed gestures.\nGibby's agents work to reconstitute their master.	As estrelas preveem um florescer de gestos proscritos.\nOs agentes de Gibby trabalham para reconstituir seu mestre.
+Proceed west and seek our ally, Blerol, that he might be forewarned.	Siga para o oeste e procure nosso aliado, Blerol, para que ele seja avisado.
+Alas, the others haven't completed their training, so you will go alone.	Infelizmente, os outros não terminaram o treinamento, então você vai sozinho.
+r:^You\ may\ proceed\ west\ and\ seek\ our\ ally,\ (.*?),\ in\ (.*?)\.\ He'll\ aid\ us\ in\ combating\ Gibby's\ agents\.$	Você pode seguir para o oeste e procurar nosso aliado, $1, em $2. Ele vai nos ajudar a combater os agentes de Gibby.
+r:^(.*?)\ must\ be\ recovered\ from\ (.*?)'s\ edifice,\ lest\ he\ divulge\ his\ secret\ knowledge\.$	É preciso resgatar $1 do edifício de $2, para que ele não revele seu conhecimento secreto.
+r:^Gibby's\ agents\ are\ led\ by\ the\ scholar\ (.*?)\.\ Proceed\ to\ his\ shielded\ fortress,\ Foglast\.\ The\ Hylemxylem\ must\ not\ be\ allowed\ to\ rise\.$	Os agentes de Gibby são liderados pelo estudioso $1. Siga até Foglast, a fortaleza dele, protegida por um escudo. O Hylemxylem não pode se erguer.
+Seek Blerol in New Muldul, to the west.	Procure Blerol em New Muldul, a oeste.
+r:^Learned\ (.*?)$	Aprendeu $1
+Hey it's Fuller.	Oi, é o Fuller.
+I heard that your TV got damaged. That's rough.\nBut, if you help me with a little task, I'll fix your TV.	Ouvi dizer que sua TV quebrou. Que chato.\nMas, se você me ajudar com uma tarefinha, eu conserto sua TV.
+It's west of your house, past the hamlet,\nover the bridge, on the island.	Fica a oeste da sua casa, depois do vilarejo,\npassando a ponte, na ilha.
+OK bye.	Tá, tchau.
+Swing by my drill castle and I'll give you further instructions.	Passa no meu castelo-broca que eu te dou mais instruções.
+What's Fimbria's deal again?	Qual é a da Fimbria mesmo?
+Our great excavation project, nearly completed,\nis suddenly sabotaged by brigands.	Nosso grande projeto de escavação, quase concluído,\nfoi de repente sabotado por salteadores.
+Proceed to drill castle for further instructions.	Siga até o castelo-broca para mais instruções.
+We've partnered to excavate an underground tomb.\nFuller digs. I handle the battles and stuff.	Fizemos uma parceria para escavar uma tumba subterrânea.\nO Fuller cava. Eu cuido das batalhas e tal.
+Where's this happen?	Onde é isso?
+West. Come, I'll allow you to join my excavation team.	No oeste. Venha, permitirei que você entre na minha equipe de escavação.
+Change Appearance?	Mudar aparência?
+*Sluuurp* Ahhh juice.	*Sluuurp* Ahhh, suco.
+You wouldn't happen to be carrying juice?	Por acaso você não estaria com suco aí?
+Give juice.	Dar suco.
+Don't give juice.	Não dar suco.
+Juiceless.	Sem suco.
+Way? Thanks!	Sério? Valeu!
+Vital signs dropping... I don't think I'm gonna make it...	Sinais vitais caindo... Acho que não vou sobreviver...
+Got HOUSE KEY.	Pegou HOUSE KEY.
+Here, take this key. You can use my monitor. It's got Soul Crisper.	Toma, pega esta chave. Pode usar meu monitor. Ele tem Soul Crisper.
+Dedusmuln, how's it goin?	Dedusmuln, e aí?
+No, no, I am Smuldunde. Dedusmuln went north, across the ocean, chasing rumors of active cabinets.	Não, não, eu sou Smuldunde. Dedusmuln foi para o norte, do outro lado do oceano, atrás de rumores de gabinetes ativos.
+r:^Dedusmuln\ went\ north\ to\ (.*?)'s\ edifice,\ seeking\ a\ cabinet\ from\ before\ the\ Accretion\.$	Dedusmuln foi para o norte, ao edifício de $1, em busca de um gabinete de antes da Acreção.
+Hello Dedusmuln.	Olá, Dedusmuln.
+The sages used cabinets to guard artifacts, and perhaps even their long lost gesture. Most have fallen into disrepair.	Os sábios usavam gabinetes para guardar artefatos, e talvez até seu gesto há muito perdido. A maioria caiu em ruínas.
+My passion? It's combining comestibles for more efficient use in combat. Well?	Minha paixão? Combinar comestíveis para um uso mais eficiente em combate. E então?
+r:^Give\ 4\ (.*?),\ get\ 1\ (.*?)$	Dê 4 $1, ganhe 1 $2
+r:^Give\ 4\ (.*?),\ get\ 1\ (.*?)$	Dê 4 $1, ganhe 1 $2
+r:^Give\ 4\ (.*?),\ get\ 1\ (.*?)$	Dê 4 $1, ganhe 1 $2
+r:^Give\ 4\ (.*?),\ get\ 1\ (.*?)$	Dê 4 $1, ganhe 1 $2
+Give NOTHING. Get NOTHING.	Dê NADA. Ganhe NADA.
+4 COFFEE combined to create 1 MULTI COFFEE.	4 COFFEE combinados para criar 1 MULTI COFFEE.
+4 JUICE combined to create 1 MULTI JUICE.	4 JUICE combinados para criar 1 MULTI JUICE.
+4 SOUL SPONGE combined to create 1 MULTI SOUL SPONGE.	4 SOUL SPONGE combinadas para criar 1 MULTI SOUL SPONGE.
+4 STEM CELL combined to create 1 MULTI STEM CELL.	4 STEM CELL combinadas para criar 1 MULTI STEM CELL.
+You don't have enough of the selected item. Combination failed.	Você não tem o suficiente do item selecionado. A combinação falhou.
+Learned Soul Crisper	Aprendeu Soul Crisper
+Used House Key	Usou House Key
+Locked	Trancado
+Used DOCK KEY.	Usou DOCK KEY.
+Locked. DOCK KEY is required.	Trancado. É preciso a DOCK KEY.
+You smash the lock with TOME OF AIRSHIP.	Você arrebenta o cadeado com o TOME OF AIRSHIP.
+Determine the source of Foglast's shield and disable it.	Descubra a fonte do escudo de Foglast e desative-o.
+Used UPPER HOUSE KEY.	Usou UPPER HOUSE KEY.
+Locked. Need UPPER HOUSE KEY.	Trancado. Precisa da UPPER HOUSE KEY.
+You need PAPER CUP.	Você precisa do PAPER CUP.
+It shall dispense no more.	Nada mais sairá dele.
+You drink from the WATER COOLER.\nMaximum WILL increased by 25 points.	Você bebe do BEBEDOURO.\nWILL máxima aumentou em 25 pontos.
+ERROR: NO REMAININGWATER	ERRO: SEM ÁGUA RESTANTE
+PAPER CUP disintegrated!	O PAPER CUP se desintegrou!
+The reservoir is empty.	O reservatório está vazio.
+You drink from the WATER COOLER.\nMaximum WILL increased.	Você bebe do BEBEDOURO.\nWILL máxima aumentou.
+Anticipate your demise!	Antecipe sua ruína!
+r:^(.*?)\ granted\ me\ the\ strength\ to\ oppose\ such\ meddling\.\nNothing\ will\ prevent\ Hylemxylem\.\ Anticipate\ your\ demise!!$	$1 me concedeu a força para me opor a tal intromissão.\nNada impedirá o Hylemxylem. Antecipe sua ruína!!
+[Sigh] Here we go.	[Suspiro] Lá vamos nós.
+Ready when you are.	Quando quiser.
+That's about the size of it.	É mais ou menos isso.
+r:^I\ am\ (.*?)\.\nI\ presume\ you\ intend\ to\ seize\ my\ guests\.$	Eu sou $1.\nPresumo que pretendam tomar meus hóspedes.
+Here to seize my guests? Foglast granted me the strength to oppose such shortsighted meddling.	Vieram tomar meus hóspedes? Foglast me concedeu a força para me opor a tal intromissão míope.
+Your being will become mortar for the Hylem-Xylem.\nAnticipate your demise!!	Seu ser virará argamassa para o Hylem-Xylem.\nAntecipe sua ruína!!
+r:^Here\ to\ seize\ my\ guests\?\ (.*?)\ granted\ me\ the\ strength\ to\ oppose\ such\ meddling\.$	Vieram tomar meus hóspedes? $1 me concedeu a força para me opor a tal intromissão.
+Your being will become mortar for the Hylemxylem.\nAnticipate your demise!!	Seu ser virará argamassa para o Hylemxylem.\nAntecipe sua ruína!!
+r:^I,\ (.*?),\ will\ end\ your\ meddling,\ and\ your\ being\ will\ become\ mortar\ for\ the\ Hylemxylem\.\nAnticipate\ your\ demise!!$	Eu, $1, darei fim à sua intromissão, e seu ser virará argamassa para o Hylemxylem.\nAntecipe sua ruína!!
+r:^I\ am\ (.*?),\ a\ humble\ servant\ of\ an\ ancient\ society\.\nAnticipate\ your\ demise!!$	Eu sou $1, um humilde servo de uma sociedade antiga.\nAntecipe sua ruína!!
+Our captors spoke of an edifice, Hylemxylem. They meant to raise it via proscribed gestures.	Nossos captores falavam de um edifício, o Hylemxylem. Pretendiam erguê-lo por meio de gestos proscritos.
+Poof!	Puf!
+By the way, please stop by my cafe when you return to town!	Aliás, passe no meu café quando voltar para a cidade!
+r:^I\ am\ (.*?),\ the\ Magnate\ of\ (.*?)\.\ What\ brings\ you\ to\ my\ humble\ abode\?$	Eu sou $1, o Magnata de $2. O que te traz à nossa humilde morada?
+Oh it's wonderful news. I am eager to return to my throne. Join me at the palace and I will reward you amply.	Ah, que notícia maravilhosa. Estamos ansiosos para voltar ao nosso trono. Junte-se a nós no palácio e o recompensaremos fartamente.
+r:^We\ discussed\ your\ case\ with\ (.*?)\ and\ he\ agreed\ to\ commute\ your\ sentence\.$	Discutimos seu caso com $1 e ele concordou em comutar sua pena.
+In a manner of speaking.	Por assim dizer.
+Return to the throneroom in New Muldul and speak to Blerol.	Volte à sala do trono em New Muldul e fale com Blerol.
+To operate this canoe you'll need a paddle.	Para operar esta canoa você vai precisar de um remo.
+Use boat?	Usar barco?
+Hi Wayne, I’m on a secret mission, so I can’t talk right now.	Oi, Wayne, tô numa missão secreta, então não posso falar agora.
+Dedusmuln joined the crew.	Dedusmuln entrou na equipe.
+I was told to expect you.\nI presume you’ve been briefed on our task here?	Fui avisado de que você viria.\nPresumo que já tenha sido informado da nossa tarefa aqui?
+Let’s get to work.	Vamos ao trabalho.
+Rebrief me.	Me explica de novo.
+Uh huh.	Aham.
+This fortress is full of bandits. Our task is to remove their leader.	Esta fortaleza está cheia de bandidos. Nossa tarefa é remover o líder deles.
+Excellent. A canal leads under the fortress walls. Take this paddle, and use the canoe.	Excelente. Um canal passa por baixo das muralhas da fortaleza. Pegue este remo e use a canoa.
+Take this paddle! Use the canoe when you’re ready to begin the operation.	Pegue este remo! Use a canoa quando estiver pronto para começar a operação.
+Dedusmuln, what are you doing out here?	Dedusmuln, o que você tá fazendo aqui fora?
+Dedusmuln, how's it goin'?	Dedusmuln, e aí?
+Wayne. I'm infiltrating the fortress. My research suggest that an intact cabinet lies within its walls.	Wayne. Estou me infiltrando na fortaleza. Minha pesquisa sugere que há um gabinete intacto dentro de suas muralhas.
+Our task has likewise brought us to this place. We'll combine forces.	Nossa tarefa também nos trouxe a este lugar. Uniremos forças.
+Why are we infiltrating?	Por que estamos nos infiltrando?
+There's a bounty on Spikeman, the edifice's resident honcho. A notorious abductor.	Há uma recompensa pelo Spikeman, o mandachuva residente do edifício. Um sequestrador notório.
+Got PADDLE.	Pegou PADDLE.
+I am the Sage of Monitors. I grant you my boons.	Eu sou o Sábio dos Monitores. Concedo-te minhas dádivas.
+Thank you.	Obrigado.
+Got SAGE TOKEN	Pegou SAGE TOKEN
+Our empire was undone by a sudden accretion. Only the cabinets recall its grandeur now.	Nosso império foi desfeito por uma súbita acreção. Só os gabinetes ainda recordam sua grandeza.
+Got Converter Worm.	Pegou Converter Worm.
+Got CONVERTER WORM	Pegou CONVERTER WORM
+I am the Sage of Monitors. I grant you my token.	Eu sou o Sábio dos Monitores. Concedo-te meu token.
+Learned Time Sigil	Aprendeu Time Sigil
+Used Tower Key	Usou Tower Key
+Locked. Tower Key is needed.	Trancado. É preciso a Tower Key.
+Used Jail Key	Usou Jail Key
+Locked.	Trancado.
+Free Blerol from the basement of Viewax’s edifice.	Liberte Blerol do porão do edifício de Viewax.
+Continue from last checkpoint?	Continuar do último checkpoint?
+Used Worm Room Key	Usou Worm Room Key
+Locked. Need Worm Room Key.	Trancado. Precisa da Worm Room Key.
+The creature clenches furiously.	A criatura se contrai furiosamente.
+The creature floats serenely.	A criatura flutua serenamente.
+Display controls	Mostrar controles
+Return to minigame	Voltar ao minigame
+Change difficulty	Mudar dificuldade
+Exit minigame	Sair do minigame
+r:^CONTROLS\nJump\*\ \ \-\ (.*?)(.*?)\#<color\nDodge/AirDash\ \-\ (.*?)(.*?)\#<color\nFire\*\*\ \-\ (.*?)(.*?)\#<color\ or\ (.*?)(.*?)\#<color\n\n\*You\ may\ jump\ again\ once\ airborne,\ and\ then\ again\ after\ a\ short\ delay\.\ Watch\ for\ Wayne's\ arms\ to\ rise\.\n\*\*Hold\ (.*?)(.*?)\#<color\ or\ (.*?)(.*?)\#<color\ to\ charge\ shot\.$	CONTROLES\nPular*  - $1$2#<color\nEsquiva/Dash aéreo - $1$4#<color\nAtirar** - $1$6#<color ou $1$8#<color\n\n*Você pode pular de novo no ar, e mais uma vez após um breve intervalo. Fique de olho nos braços do Wayne subindo.\n**Segure $1$6#<color ou $1$8#<color para carregar o tiro.
+SET DIFFICULTY	DEFINIR DIFICULDADE
+Tough Nut: Wayne is knocked back when hurt.	Osso Duro: Wayne é arremessado para trás ao se ferir.
+Cashew: Wayne is not knocked back when hurt.	Castanha: Wayne não é arremessado para trás ao se ferir.
+Select difficulty:	Selecione a dificuldade:
+Normal: Wayne is knocked back when hit.	Normal: Wayne é arremessado para trás ao ser atingido.
+Easy: Wayne is not knocked back when hit.	Fácil: Wayne não é arremessado para trás ao ser atingido.
+God Mode: Wayne only takes damage from lava. Enemy health is reduced. Air-dash is unlimited.	Modo Deus: Wayne só sofre dano da lava. A vida dos inimigos é reduzida. Dash aéreo ilimitado.
+We'll need to disable Foglast's shield to proceed. There should be an external facility, where the worm is housed.	Precisaremos desativar o escudo de Foglast para prosseguir. Deve haver uma instalação externa, onde fica o verme.
+Caffeination is prudent when combating a shield worm.	Cafeinar-se é prudente ao combater um verme do escudo.
+r:^Foglast's\ sorcerers\ seek\ to\ restore\ (.*?)\ and\ his\ associated\ fortress,\ Hylemxylem\.$	Os feiticeiros de Foglast buscam restaurar $1 e sua fortaleza associada, o Hylemxylem.
+The Hylemxylem draws nutrients from Parallido.	O Hylemxylem suga nutrientes de Parallido.
+Hmm.	Hum.
+The sages' airship will arm us, for our 	A aeronave dos sábios há de nos armar, para os nossos 
+No, it’s a seasonally occurring lamellar structure.	Não, é uma estrutura lamelar que ocorre sazonalmente.
+New haircut?	Cabelo novo?
+Nice breeze up here.	Que brisa boa aqui em cima.
+Our next target is the clandestine facility, north of Somsnosa's ranch.	Nosso próximo alvo é a instalação clandestina, ao norte do rancho de Somsnosa.
+r:^Now\ that\ the\ shield's\ down,\ we\ can\ reach\ Foglast,\ the\ domain\ of\ (.*?)\.$	Agora que o escudo caiu, podemos chegar a Foglast, o domínio de $1.
+We'll need to search the subterrain for a means of reaching Hylemxylem.	Precisaremos vasculhar o subterrâneo atrás de um meio de chegar ao Hylemxylem.
+r:^Ah,\ (.*?),\ the\ terrible\ power\ of\ the\ sages\.\ I\ can't\ wait\ to\ try\ it\ out\.$	Ah, $1, o terrível poder dos sábios. Mal posso esperar para testar.
+We need to find Foglast's shield generator.\nNice breeze up here.	Precisamos encontrar o gerador do escudo de Foglast.\nQue brisa boa aqui em cima.
+r:^The\ sages'\ gesture\ would\ ensure\ (.*?)'s\ destruction\.\ But\ it\ was\ buried\ deep\ in\ the\ subterrain\.$	O gesto dos sábios garantiria a destruição de $1. Mas ele foi enterrado nas profundezas do subterrâneo.
+Left unchecked, the Hylemxylem will wholly drain Parallido. That would be bad.	Se nada for feito, o Hylemxylem drenará Parallido por completo. Isso seria ruim.
+Long ago, I could not acquire the sages' gesture.	Há muito tempo, não consegui obter o gesto dos sábios.
+That big airship is a remnant of the sages' empire. I could not acquire the 	Aquela grande aeronave é um vestígio do império dos sábios. Não consegui obter o 
+That big airship is a remnant of the sages' empire. I was denied their gesture in the past, but, perhaps now...	Aquela grande aeronave é um vestígio do império dos sábios. No passado, seu gesto me foi negado, mas, quem sabe agora...
+Thanks for helping with that clandestine facility.	Valeu pela ajuda com aquela instalação clandestina.
+Thanks, it is. The ranch attracts a lot of beasts like that.\nAnyway, the bicorn was getting stale so I decided to refresh my image.	Valeu, é sim. O rancho atrai um monte de bichos desses.\nEnfim, o bicórnio tava ficando batido, então resolvi renovar o visual.
+Eh, you know. My old island was overrun by ambulant skulls, once again. So I set up the juice ranch here, that's going OK.	Eh, sabe como é. Minha ilha antiga foi tomada por caveiras ambulantes, de novo. Aí montei o rancho de suco aqui, tá indo bem.
+r:^Oh\ yeah,\ I\ found\ a\ (.*?)\ in\ the\ worm\ room\.\ I\ know\ you're\ fond\ of\ this\ stuff\.$	Ah é, achei um $1 na sala do verme. Sei que você curte essas coisas.
+Dig the new hat. Is that from a post dog?	Curti o chapéu novo. É de um cão postal?
+I don’t absorb Power stat from bugs anymore. They say it’s unethical.	Não absorvo mais o atributo Poder de insetos. Dizem que é antiético.
+r:^Got\ (.*?)$	Pegou $1
+Thanks. The bicorn was getting stale so I changed it up.	Valeu. O bicórnio tava ficando batido, aí mudei.
+POWER from bugs? I'm taking a break from that. Maybe I took it a little too far last time, you know?	PODER de insetos? Tô dando um tempo nisso. Talvez eu tenha exagerado da última vez, sabe?
+I set up the juice ranch after my old island was overrun by ambulant skulls.	Montei o rancho de suco depois que minha ilha antiga foi tomada por caveiras ambulantes.
+So, how've you been?	E aí, como você tá?
+I absorbed too much POWER from bugs, so I had to take some time off. I'm afraid I left my gloves back on my old island, before it was overrun again by ambulant skulls.	Absorvi PODER demais de insetos, então tive que dar um tempo. Acho que deixei minhas luvas na minha ilha antiga, antes de ela ser tomada de novo por caveiras ambulantes.
+What happened to all that POWER you absorbed from bugs, back in the day? That would be useful vs. Gibby.	O que aconteceu com todo aquele PODER que você absorvia de insetos, antigamente? Seria útil contra o Gibby.
+The POWER from bugs? so I had to take some time off. I'm afraid I left my gloves back on my old island, before it was overrun again by ambulant skulls.	O PODER dos insetos? Então, tive que dar um tempo. Acho que deixei minhas luvas na minha ilha antiga, antes de ela ser tomada de novo por caveiras ambulantes.
+Bugs? I don't know what you're talking about.	Insetos? Não sei do que você tá falando.
+POWER from bugs? I'm taking a break from that. I had to take some time off while the side effects died down.	PODER dos insetos? Tô dando um tempo disso. Tive que parar um pouco até os efeitos colaterais passarem.
+No problem. We trained for that sort of op at the Waynehouse.	Sem problema. A gente treinou pra esse tipo de operação na Waynehouse.
+I set up the juice ranch after my old island was overrun by ambulant skulls. It's been OK, but I'm kind of glad to be back on the warpath.\n\nI set up the juice ranch after my old island was overrun by ambulant skulls. It's been OK, but I'm kind of glad to be back on the warpath.\nEh, you know. My old island was overrun by ambulant skulls, once again. Set up the juice ranch here, that's going OK. 	Montei o rancho de suco depois que minha ilha antiga foi tomada por caveiras ambulantes. Tá indo bem, mas até que tô feliz de voltar pra guerra.\n\nMontei o rancho de suco depois que minha ilha antiga foi tomada por caveiras ambulantes. Tá indo bem, mas até que tô feliz de voltar pra guerra.\nEh, sabe como é. Minha ilha antiga foi tomada por caveiras ambulantes, de novo. Montei o rancho de suco aqui, tá indo bem. 
+I heard that juice ranching's hard. Sorry about your island.	Ouvi dizer que rancho de suco é puxado. Sinto muito pela sua ilha.
+It's fine, I'm kind of glad to be back on the warpath.	Tudo bem, até que tô feliz de voltar pra guerra.
+Confront Gibby in the Hylemxylem.	Enfrente Gibby no Hylemxylem.
+Combat has begun.	O combate começou.
+You have the initiative.	Você tem a iniciativa.
+I am the Sage of Satellites. Long have I resided upon this beach chair. Acquire my goods.	Sou o Sábio dos Satélites. Há muito resido nesta cadeira de praia. Adquire minhas dádivas.
+Go, seek the other sages. Three tokens open a door at Parallido.	Vai, busca os outros sábios. Três tokens abrem uma porta em Parallido.
+r:^Proceed\ to\ the\ big\ airship,\ (.*?),\ where\ the\ monitor\ of\ ancients\ resides\.\ $	Segue até a grande aeronave, $1, onde reside o monitor dos antigos. 
+In the depths of this buried edifice, a switch will reveal its hiding place.	Nas profundezas deste edifício soterrado, um interruptor revelará seu esconderijo.
+r:^Only\ the\ sages’\ gesture\ can\ defeat\ (.*?)\ and\ his\ Hylemxylem\.$	Só o gesto dos sábios pode derrotar $1 e seu Hylemxylem.
+Got Sage Gloves.	Obteve Luvas do Sábio.
+r:^Got\ (.*?)$	Obteve $1
+Used DEEP KEY	Usou DEEP KEY
+Locked. DEEP KEY is needed.	Trancado. É preciso a DEEP KEY.
+Warp activated. Enter pool?	Warp ativado. Entrar na poça?
+Something approacheth!	Algo se aproxima!
+You have INITIATIVE.	Você tem a INICIATIVA.
+Screen	Tela
+r:^Learned\ (.*?)$	Aprendeu $1
+The monitor is busted.	O monitor tá quebrado.
+r:^The\ monitor\ remains\ dark\.\nAttach\ more\ (.*?)s\ to\ their\ receptacles\.$	O monitor continua apagado.\nEncaixe mais $1s nos receptáculos.
+In this flying hall are stored the treasures of the sages.	Neste salão voador estão guardados os tesouros dos sábios.
+I can give you a great price on some of that junk you're lugging around.	Posso te fazer um ótimo preço nessa tralha que você anda carregando.
+...I suppose I could part with some, for a price.	...Acho que posso abrir mão de algumas, por um preço.
+It's a receptacle for a sage token.	É um receptáculo para um sage token.
+How furiously it wriggles.	Com que fúria ele se contorce.
+Sage token placed.	Sage token encaixado.
+Alas, we are tokenless.	Ai de nós, estamos sem tokens.
+The key is ancient. Whatever door it unlocks is likely deep underground, buried in the Accretion.	A chave é antiga. Seja qual for a porta que ela abre, deve estar nas profundezas, soterrada na Acreção.
+Many have tried to overcome the cabinets, but only you have succeeded.	Muitos tentaram vencer os gabinetes, mas só você conseguiu.
+Take this multi-juice. May it buttress your resolve as you uncover more of the sages' artifacts.	Toma este multi-juice. Que ele fortaleça tua determinação enquanto desenterras mais artefatos dos sábios.
+Got MULTI JUICE	Obteve MULTI JUICE
+This is a really strong TV. You need CLICKER to use it though.\nI can part with mine for, say, 300 Bones.	Esta é uma TV bem forte. Mas você precisa de CLICKER pra usar.\nPosso te passar o meu por, sei lá, 300 Ossos.
+I'll pass	Deixa pra lá
+Pay 300 Bones.	Pagar 300 Ossos.
+I feel so blessed to be able to share my love for TV with others.	Me sinto tão abençoado por poder compartilhar meu amor pela TV com os outros.
+Got CLICKER	Obteve CLICKER
+You don't have 300 bones.	Você não tem 300 ossos.
+Smuldunde, what brings you to this remote place?	Smuldunde, o que te traz a este lugar remoto?
+My instruments show that a hidden chamber exists behind a sarcophagous. Not this sarcophagous though, alas.	Meus instrumentos indicam que existe uma câmara oculta atrás de um sarcófago. Não deste sarcófago, porém, infelizmente.
+Smuldunde, how is it that you are in this locked room?	Smuldunde, como é que você tá nesta sala trancada?
+Perhaps under the primary temple structure.	Talvez sob a estrutura principal do templo.
+Aha, more sacrifices approach! You will become a foundation for Hylem-xylem! Start the combats!	Ahá, mais sacrifícios se aproximam! Vocês serão alicerce para o Hylem-xylem! Comecem os combates!
+Reconstitution's proscribed. Prepare your gloves.	Reconstituição é proscrita. Preparem as luvas.
+r:^Some\ know\ him\ as\ Gibbulus\.\ Others\ Gibb\-Ra\.\ In\ Mocetul\ they\ whispered\ Gibleinulb\.\ (.*?)\ has\ been\ known\ by\ many\ names\.$	Alguns o conhecem como Gibbulus. Outros, Gibb-Ra. Em Mocetul sussurravam Gibleinulb. $1 já foi conhecido por muitos nomes.
+r:^You'd\ test\ your\ amateurish\ gestures\ against\ (.*?),\ master\ of\ Foglast\?\nYou\ will\ all\ become\ a\ foundation\ for\ the\ Hylemxylem!\ Commence\ the\ combats!$	Vocês ousam testar seus gestos amadores contra $1, mestre de Foglast?\nTodos vocês serão alicerce para o Hylemxylem! Iniciem os combates!
+Now, approach! You will become a foundation for his Hylem-xylem! Commence the combats!	Agora, aproximem-se! Vocês serão alicerce para o Hylem-xylem dele! Iniciem os combates!
+Since the moon was trashed, long have I have sought the remnant Gibbylet. Dreamt of its reconstitution.	Desde que a lua foi detonada, há muito busco o Gibbylet remanescente. Sonhei com sua reconstituição.
+r:^Learned\ (.*?)$	Aprendeu $1
+You want to use that TV, you're gonna need CLICKER. Fortunately I happen to have one.	Se quer usar essa TV, vai precisar de CLICKER. Por sorte, eu tenho um.
+Used BRIDGE KEY.	Usou BRIDGE KEY.
+I can give you a great offer on some of that junk you're hauling.	Posso te fazer uma ótima oferta nessa tralha que você tá arrastando.
+Crew	Equipe
+Behold, the heart of the renewed Hylemxylem. Fueled by the terrestrial Juices, we will forge an improved zone.	Contemplem o coração do Hylemxylem renovado. Abastecidos pelos Sucos terrestres, forjaremos uma zona aprimorada.
+A lofty goal. 	Uma meta elevada. 
+It was a failure. Only now does the accretion's long dark age begin to subside.	Foi um fracasso. Só agora a longa era sombria da acreção começa a se dissipar.
+Only once before has such a magnificent structure risen.	Só uma vez antes uma estrutura tão magnífica se ergueu.
+You prefer 	Você prefere 
+Gibby! Emerge from that vessel. The Hylemxylem was a failure. Only now does the Accretion's long dark age begin to subside.	Gibby! Saia desse receptáculo. O Hylemxylem foi um fracasso. Só agora a longa era sombria da Acreção começa a se dissipar.
+This will be different	Desta vez será diferente
+I forgive you for destroying my satellite. From this world's matter I'll produce a better one, and perhaps even allow you a space there.	Eu os perdoo por destruírem meu satélite. Da matéria deste mundo produzirei um melhor, e talvez até lhes conceda um espaço lá.
+You'd sacrifice 	Você sacrificaria 
+That day at [name], you...	Aquele dia em [name], você...
+Very well. There is no need for verbal debate.\nI've bathed in the terrestrial Juice. Witness my omnipotence.	Muito bem. Não há necessidade de debate verbal.\nBanhei-me no Juice terrestre. Testemunhe minha onipotência.
+Alas, I've become habituated to this shabby planet.	Ai de mim, acostumei-me a este planeta mixuruca.
+Pongorma, you witnessed the empire of the Sages. Only through my work here can such grandeur again be realized.	Pongorma, tu testemunhaste o império dos Sábios. Só por meio de minha obra aqui tal grandeza poderá se realizar outra vez.
+So many artifacts remain hidden from us. You'd rob us of the joy of uncovering them?	Tantos artefatos ainda estão ocultos de nós. Você nos roubaria a alegria de desenterrá-los?
+Enough! I oppose your value system.	Basta! Eu me oponho ao seu sistema de valores.
+You'd mulch this entire zone?\nI just got the new ranch set up.	Cê vai triturar esta zona inteira?\nEu acabei de montar o rancho novo.
+Spare me your trivialities. Pongorma, you witnessed the empire of the Sages. Only through my work here can such grandeur again be realized.	Poupe-me de suas trivialidades. Pongorma, tu testemunhaste o império dos Sábios. Só por meio de minha obra aqui tal grandeza poderá se realizar outra vez.
+You were not even a larva, when that prior 'xylem formed. Had you witnessed it, you would not malign it so.	Você nem era larva quando aquele 'xylem anterior se formou. Se o tivesse testemunhado, não o difamaria tanto.
+My martial philosophy precludes reconciliation.\nAnd, I fear I've become habituated to this shabby planet.	Minha filosofia marcial impede a reconciliação.\nE, receio, acostumei-me a este planeta mixuruca.
+r:^Used\ (.*?)$	Usou $1
+Used UPPER CHAMBER KEY	Usou UPPER CHAMBER KEY
+Vessel Room Key is needed.	É preciso a Vessel Room Key.
+Upper Chamber Key is needed.	É preciso a Upper Chamber Key.
+Fluid	Fluido
+Lever	Alavanca
+Statue	Estátua
+I guess it's stuck this way forever.	Acho que vai ficar preso assim pra sempre.
+The upper reservoir is now drained.	O reservatório superior foi drenado.
+The lower reservoir is now drained.	O reservatório inferior foi drenado.
+All is well.	Tudo bem.
+Been collecting antennas I see. I can take those off your hands.	Andou colecionando antenas, pelo visto. Posso te livrar delas.
+r:^(.*?)\ ANTENNAS\ given\.\nCurrent\ CHARGE\ UP\ power:\ (.*?)$	$1 ANTENNAS entregues.\nPoder atual de CHARGE UP: $2
+Bring more ANTENNAS to increase CHARGE UP's potency.	Traga mais ANTENNAS pra aumentar a potência de CHARGE UP.
+OK I'll try. Thanks.	Tá, vou tentar. Valeu.
+Learned Charge Up	Aprendeu Charge Up
+Call Airship?	Chamar aeronave?
+No\n	Não\n
+You must first acquire an airship.	Primeiro você precisa conseguir uma aeronave.
+Member 1	Membro 1
+Member 2	Membro 2
+Got DOCK KEY	Obteve DOCK KEY
+r:^Ah,\ Wayne\.\ Thanks\ for\ your\ assistance\ at\ (.*?)'s\ Edifice\.$	Ah, Wayne. Obrigado pela ajuda no Edifício de $1.
+Unfortunately, a new crisis is upon us...	Infelizmente, uma nova crise se abate sobre nós...
+Take the DOCK KEY. In the northwest corner of this town is a stair to the airship dock.\nThe vehicle will allow you to reach the vault's location, south of here on the island of Foglast.	Leve a DOCK KEY. No canto noroeste desta cidade há uma escada para a doca da aeronave.\nO veículo permitirá que você chegue à localização do cofre, ao sul daqui, na ilha de Foglast.
+Our knowledge of Foglast is limited. A force-field surrounds it; you’ll need to deactivate it.	Nosso conhecimento sobre Foglast é limitado. Um campo de força a envolve; você precisará desativá-lo.
+Hmm...	Hum...
+Aha! We almost forgot, here is your reward for rescuing us. Ha.	Ahá! Quase esquecemos, aqui está sua recompensa por nos resgatar. Ha.
+That is all. Return after you've thwarted our adversary at Foglast.	Isso é tudo. Volte depois de frustrar nosso adversário em Foglast.
+Got 100 bones	Obteve 100 ossos
+Long ago, when the tyrant Gibby was defeated, a remnant survived and came into our possession.	Há muito tempo, quando o tirano Gibby foi derrotado, um remanescente sobreviveu e veio parar em nossa posse.
+r:^We\ called\ it\ the\ Gibbylet,\ and,\ finding\ it\ indestructible,\ hid\ that\ dread\ residue\ in\ a\ remote\ vault\.\nAlas,\ the\ vault's\ location\ was\ coerced\ from\ us\ by\ the\ agents\ of\ (.*?),\ who\ now\ works\ to\ unseal\ it\.$	Nós o chamamos de Gibbylet e, ao constatar que era indestrutível, escondemos aquele resíduo temível num cofre remoto.\nInfelizmente, a localização do cofre nos foi arrancada à força pelos agentes de $1, que agora trabalha para abri-lo.
+The vault is likely already being opened, perhaps at this very moment...	O cofre provavelmente já está sendo aberto, talvez neste exato momento...
+r:^Maybe\ you'd\ better\ take\ (.*?)\ as\ well\.\ Behold\ it\ in\ your\ Inventory\ if\ you\ need\ a\ control\ summary\.$	Talvez seja melhor você levar $1 também. Veja no seu Inventário se precisar de um resumo dos controles.
+Unlock the airship dock in the north-west corner of New Muldul.	Destranque a doca da aeronave no canto noroeste de New Muldul.
+I suppose yeah.	Acho que sim.
+I see you’ve recovered from your pod fugue. Hmm, perhaps you can help me. The boss tasked me with recovering his recently abducted subjects.	Vejo que te recuperaste da fuga do casulo. Hum, talvez possas me ajudar. O chefe me incumbiu de recuperar seus súditos recém-sequestrados.
+Pongorma joined the crew.	Pongorma entrou na equipe.
+I mean to recover him, in anticipation of reward monies. You're garbed for combats; perhaps you'd like to join me? 	Pretendo resgatá-lo, na expectativa de recompensas pecuniárias. Estás trajado para combates; talvez queiras te juntar a mim? 
+Wonderful. Take this pneumatophore. I trust you know how to use it?	Esplêndido. Toma este pneumatophore. Confio que sabes usá-lo?
+Got 100 Bones.	Obteve 100 Ossos.
+Take this Pneumatophore. It will allow you to follow the trail across chasms and expanses.\nTry pressing and holding the [dodge button] while airborne.	Toma este Pneumatophore. Ele te permitirá seguir a trilha através de abismos e vastidões.\nTente apertar e segurar o [dodge button] enquanto estiver no ar.
+Got PNEUMATOPHORE.	Obteve PNEUMATOPHORE.
+r:^Sir\ Pongorma\.\ What\ brings\ you\ to\ (.*?)\?$	Sir Pongorma. O que te traz a $1?
+I think they went over this at the Waynehouse. Give me that.	Acho que eles ensinaram isso na Waynehouse. Me dá isso aí.
+(You may select the Pneumatophore in your Inventory to see a control summary)	(Você pode selecionar o Pneumatophore no Inventário para ver um resumo dos controles)
+Excellent.	Excelente.
+r:^The\ Tricushioned\ Chair\ lies\ vacant\.\ Lord\ (.*?)\ has\ been\ abducted,\ taken\ north\ to\ (.*?)’s\ edifice\.$	A Cadeira Tri-Almofadada jaz vazia. Lorde $1 foi sequestrado e levado ao norte, para o edifício de $2.
+OK then. Ample markings were left as the abduction occurred. We can follow them to reach our goal.	Muito bem. Muitas marcas foram deixadas durante o sequestro. Podemos segui-las para alcançar nosso objetivo.
+I dig the new hat, by the way.	Curti o chapéu novo, aliás.
+Thank you. It is fish themed.	Obrigado. É temático de peixe.
+(You may regard the Pneumatophore in your Inventory to see a control summary)	(Você pode contemplar o Pneumatophore no Inventário para ver um resumo dos controles)
+Old Wayne sensed proscribed gestures, and sent me to warn Blerol. He must be recovered.	O Velho Wayne pressentiu gestos proscritos e me mandou avisar o Blerol. Precisamos resgatar ele.
+Just so. And, I've sourced fresh Pneumatophores to facilitate our journey. I trust you need no instruction in their usage?	Exatamente. E providenciei Pneumatóforos novos para facilitar nossa jornada. Confio que dispensas instruções sobre seu uso?
+Then we must recover him.	Então devemos resgatá-lo.
+Proceed north to Viewax’s edifice. Use air-dash to cross the ocean.	Siga para o norte até o edifício de Viewax. Use o impulso aéreo para cruzar o oceano.
+The Hylemxylem cursed this land.\nOnly by dint of royal blood was I spared from transformation.	O Hylemxylem amaldiçoou esta terra.\nSó por força do sangue real fui poupado da transformação.
+The ancient gestures could defeat Fuller.\nAlas, their TVs were sealed in the subterrain.	Os gestos antigos poderiam derrotar Fuller.\nInfelizmente, suas TVs foram seladas no subterrâneo.
+At least the treasury remains undisturbed.	Ao menos o tesouro permanece intocado.
+Alas, now even the treasury has been horribly plundered.	Ai de mim, agora até o tesouro foi horrivelmente saqueado.
+Fuller may only be truly defeated by ancient gestures.\nAlas, their TVs lie deep in the subterrain.	Fuller só pode ser verdadeiramente derrotado por gestos antigos.\nInfelizmente, suas TVs jazem no fundo do subterrâneo.
+I am the Sage of Accretions. I bestow my goods upon you.	Sou o Sábio das Acreções. Concedo-te minhas dádivas.
+Great. Thank you.	Beleza. Valeu.
+A great gesture may oppose Gibby. But accretions place it beyond our reach, and embolden his agents as they seek reconstitution.	Um grande gesto pode se opor a Gibby. Mas as acreções o põem fora de nosso alcance e encorajam seus agentes em busca da reconstituição.
+Got Bottomless Juice.	Obteve Bottomless Juice.
+Got BOTTOMLESS JUICE	Obteve BOTTOMLESS JUICE
+You gonna, like, select a destination?	Você vai, tipo, escolher um destino?
+r:^(.*?)'s\ Edifice$	Edifício de $1
+Worm Pod	Casulo do Verme
+Sage Labyrinth	Labirinto do Sábio
+TV Island	Ilha da TV
+Shield Facility	Instalação do Escudo
+Learned Teledenudate	Aprendeu Teledenudate
+Used Cave Key	Usou Cave Key
+r:^(.*?)\ meat\ tendered\.\ Maximum\ flesh\ increased\ by\ (.*?)\.\ $	$1 de carne ofertada. Flesh máxima aumentou em $1. 
+Warp activated. This fluid leads to the Afterlife.	Warp ativado. Este fluido leva ao Além.
+Enter	Entrar
+Don't	Não
+fail	falhar
+succeed	conseguir
+When this creature is slain, the fog will disperse.	Quando esta criatura for abatida, a névoa vai se dissipar.
+This horn will summon the 	Esta corneta vai convocar o 
+Proceed south to Foglast. Interrupt the ritual there.	Siga para o sul até Foglast. Interrompa o ritual de lá.
+So when we saw a herd of course we resolved to construct the drill.\nI anticipate an ancient underground edifice...	Então, quando vimos uma manada, é claro que decidimos construir a broca.\nPrevejo um antigo edifício subterrâneo...
+Perhaps you noticed the large birds outside. You know, they're drawn to the sages' artifacts...	Talvez você tenha notado as aves grandes lá fora. Sabe, elas são atraídas pelos artefatos dos sábios...
+The borehole will be finished in just a few weeks. You might return here then; we’ll need someone for combats during the expedition.	O poço de sondagem fica pronto em só algumas semanas. Volte aqui então; vamos precisar de alguém para os combates durante a expedição.
+r:^The\ excavation\ would\ proceed\ more\ rapidly\ if\ we\ had\ (.*?)\.$	A escavação andaria mais rápido se tivéssemos $1.
+r:^Can\ it\ be\?\ You've\ brought\ (.*?)\?\ Please,\ grant\ us\ this\ (.*?)\ that\ the\ excavation\ may\ at\ last\ be\ completed\.$	Será possível? Você trouxe $1? Por favor, nos conceda este $1 para que a escavação enfim seja concluída.
+Well, I guess it's OK.	Bom, acho que tudo bem.
+Wonderful! Go on, toss it in.	Maravilha! Vai, joga lá dentro.
+r:^The\ excavation\ is\ complete!\ We\ could\ not\ have\ done\ it\ without\ your\ (.*?)\.\ You\ should\ be\ first\ to\ witness\ what\ treasures\ lie\ beneath\ us\.$	A escavação está concluída! Não teríamos conseguido sem seu $1. Você deve ser o primeiro a testemunhar os tesouros que jazem abaixo de nós.
+Learned Fate Sandbox	Aprendeu Fate Sandbox
+Learned NEMATODE INTERFACE	Aprendeu NEMATODE INTERFACE
+It’s rare that we get visitors out here.\nWe've reserved this commemorative garment. Go on, take it!	É raro a gente receber visita aqui.\nGuardamos esta vestimenta comemorativa. Vai, pode pegar!
+Feel free to take some of the ambient juice boxes as well. Tell your friends!	Fique à vontade pra pegar umas caixinhas de suco ambientes também. Conta pros amigos!
+Got RANCHER PONCHO.	Obteve RANCHER PONCHO.
+Ah, Wayne. Help me out here.	Ah, Wayne. Me dá uma mão aqui.
+Thanks. They hid themselves within a giant juice beast egg, and were thus able to enter this place uncontested.	Valeu. Eles se esconderam dentro de um ovo gigante de fera-de-suco, e assim conseguiram entrar aqui sem resistência.
+We should check it out.	Bora dar uma olhada.
+r:^These\ were\ agents\ of\ (.*?)\.\ They're\ known\ to\ rely\ on\ such\ subterfuge\.$	Eram agentes de $1. São conhecidos por apelar pra esse tipo de subterfúgio.
+Got WORM ROOM KEY.	Obteve WORM ROOM KEY.
+It would be a shame	Seria uma pena
+Then that is our next destination.	Então esse é nosso próximo destino.
+This should unlock their clandestine facility, to the north. Ever since it went up they’ve been trying to displace this ranch.	Isto deve abrir a instalação clandestina deles, ao norte. Desde que ela foi erguida, eles tão tentando tirar este rancho daqui.
+Behold, they shed a key.	Vejam, eles soltaram uma chave.
+Vertical Joystick Axis	Eixo Vertical do Analógico
+Move Up	Mover para cima
+Move Down	Mover para baixo
+UI Left	UI Esquerda
+UI Right	UI Direita
+UI Up	UI Cima
+UI Down	UI Baixo
+Horizontal Joystick Axis	Eixo Horizontal do Analógico
+Move Right	Mover para a direita
+Move Left	Mover para a esquerda
+*huff puff* 	*uff uff* 
+Those who bear pneumatophores may dodge while airborne. Some may even briefly fly.	Quem porta pneumatóforos pode se esquivar no ar. Alguns conseguem até voar por um instante.
+*slap!* Did you talk to Old Wayne? *slap!* Up on the roof. *slap!* Had a task for you.	*plaft!* Falou com o Velho Wayne? *plaft!* Lá no telhado. *plaft!* Ele tem uma tarefa pra você.
+Old Wayne says we've got to be ready in case Gibby's reconstituted.	O Velho Wayne disse que temos que estar prontos caso o Gibby seja reconstituído.
+*slap!* Start combats with a timely slap, *slap!* to gain a brief WILL BONUS. *slap!*	*plaft!* Comece os combates com um tapa no momento certo, *plaft!* pra ganhar um breve BÔNUS DE WILL. *plaft!*
+Combats can often be avoided by rolling.	Muitas vezes dá pra evitar os combates rolando.
+Pools with fountains are linked to the Afterlife. From there, you may return to any such pool you’ve previously entered.	Poças com fontes são ligadas ao Além. De lá, você pode voltar a qualquer poça dessas em que já tenha entrado.
+Use bathtub?	Usar a banheira?
+I heard that, uh, TVs bestow the techniques of gestural combat.	Ouvi dizer que, hã, as TVs concedem as técnicas do combate gestual.
+Back when the accretion hit, the strongest gesture was buried.	Quando a acreção veio, o gesto mais forte ficou soterrado.
+Do you think I'll be able to roll as well as you, if I keep training? Old Wayne says I can leave the house then.	Você acha que eu vou conseguir rolar tão bem quanto você, se continuar treinando? O Velho Wayne disse que aí eu posso sair de casa.
+By holding down the jump button, one may slow their descent. After many years of training, of course.	Segurando o botão de pulo, é possível desacelerar a queda. Após muitos anos de treino, é claro.
+It's empty, for now.	Está vazio, por enquanto.
+r:^I\ saw\ Pongorma\ heading\ west,\ to\ (.*?),\ the\ domain\ of\ (.*?)\.$	Vi o Pongorma indo para o oeste, para $1, o domínio de $2.
+Cleanliness prevents negative statuses for 1 round.\nSlapping bugs is a great way to restore your Flesh and Will.\nWhen you're in the field, bugs can provide convenient sustenance. Slap 'em to access it.	Limpeza previne status negativos por 1 rodada.\nTapas em insetos recuperam sua Flesh e sua Will.\nEm campo, insetos são um sustento prático. Dê um tapa neles.
+Sometimes we find ‘em too late and then you just have to tear ‘em out before they turn bad. You hate to see that.	Às vezes a gente acha eles tarde demais, e aí só resta arrancar antes que estraguem. É triste de ver.
+They’re doing that big excavation in the southwest. I tried to get a closer look but was savagely whomped by Galliforms.	Estão fazendo aquela escavação enorme no sudoeste. Tentei olhar mais de perto, mas levei uma surra selvagem dos Galiformes.
+Hylethems? They’re hylem-rich cave formations. You’re just hearin’ about this now?	Hylethems? São formações de caverna ricas em hylem. Só agora você tá sabendo disso?
+As our meditations turned more practical, bodies became largely superfluous.	À medida que nossas meditações ficaram mais práticas, os corpos se tornaram em grande parte supérfluos.
+Eeeeurc.. krkrkrkr. Huuuuuuu.\nWhen the sages' great ship, the Huuuu, was entombed ...	Eeeeurc.. krkrkrkr. Huuuuuuu.\nQuando a grande nave dos sábios, a Huuuu, foi sepultada ...
+r:^Calthemite\ husbandry\ brought\ us\ prosperity,\ but\ also\ made\ us\ a\ target\ for\ opportunists\ like\ (.*?)\.$	A criação de calthemitas nos trouxe prosperidade, mas também nos tornou alvo de oportunistas como $1.
+r:^I\ knew\ (.*?)\ would\ betray\ us!\ Villainous\ slug!$	Eu sabia que $1 ia nos trair! Lesma vil!
+Slapping bugs is a great way to restore your Flesh and Will.\nTry it out sometime!	Dar tapa em insetos é um ótimo jeito de recuperar sua Flesh e sua Will.\nExperimenta qualquer hora!
+Welcome to New Muldul. Behold the splendor.	Bem-vindo a New Muldul. Contemple o esplendor.
+r:^Heed\ my\ words\.\ Attack\ a\ (.*?),\ it's\ gonna\ release\ its\ sleep\ spores\.$	Ouça bem. Ataque um $1 e ele vai soltar os esporos do sono.
+If you meet poolman, burning is effective.	Se encontrar um homem-poça, queimar é eficaz.
+The fronds are obviously valuable, but it’s important to trim them anyway, so you don’t get poolmen.	As frondes são obviamente valiosas, mas é importante podar mesmo assim, pra não dar homens-poça.
+r:^An\ impassable\ forcefield\ surrounds\ (.*?)'s\ fortress\.\ I'd\ wager\ they've\ set\ up\ a\ worm\ remotely\ for\ the\ purpose\.\ It's\ how\ I'd\ do\ it\.$	Um campo de força intransponível cerca a fortaleza de $1. Aposto que instalaram um verme remotamente pra isso. É como eu faria.
+r:^The\ villain\ (.*?)\ is\ at\ last\ smote,\ and\ peace\ shall\ endure\ forevermore\.$	O vilão $1 enfim foi abatido, e a paz há de perdurar para todo o sempre.
+Poolwine, that potable residue, offers fleeting strength followed by the tingle of corporeal dissolution.	O Poolwine, esse resíduo potável, oferece força passageira seguida do formigamento da dissolução corpórea.
+Chief Blerol is, uh, not in at the moment, I'm afraid. Oh, feel free to go in, though.	O Chefe Blerol, hã, não está no momento, infelizmente. Ah, mas fique à vontade pra entrar.
+Long ago, Lord Gibbulus wisely ruled this land. That prosperous era was cut short by wretched anarchists.	Há muito tempo, o Lorde Gibbulus governava sabiamente esta terra. Essa era próspera foi interrompida por anarquistas desprezíveis.
+It all comes down to thoughtful use of comestibles.	Tudo se resume ao uso criterioso de comestíveis.
+Savvy combaters.\nIf you're unsure of a comestible's utility, read its data in your inventory menu.\nThe labyrinth was buried by charged gesticulations, such as are only known \nto Sages.\nSages wrought massive airships.	Combatentes espertos.\nSe não souber a utilidade de um comestível, leia os dados dele no menu de inventário.\nO labirinto foi soterrado por gesticulações carregadas, como só conhecem \nos Sábios.\nOs Sábios forjaram aeronaves colossais.
+Our primary industry is artisanal calthemite husbandry. As you can imagine, there's great synergy with glove lathing.	Nossa principal indústria é a criação artesanal de calthemitas. Como você pode imaginar, há grande sinergia com o torneamento de luvas.
+r:^(.*?)\ When\ hylethems\ are\ frondose\ \nThe\ harvest\ time’s\ upon\ us\.\ (.*?)$	$1 Quando os hylethems estão frondosos \nÉ chegada a hora da colheita. $1
+This door is locked from inside.	Esta porta está trancada por dentro.
+r:^When\ the\ Accretion\ buried\ the\ sages'\ great\ ship,\ (.*?),\ my\ wife\ and\ I\ were\ stranded\ here\ on\ the\ surface\.$	Quando a Acreção soterrou a grande nave dos sábios, $1, eu e minha esposa ficamos presos aqui na superfície.
+When the sages' great ship, Huuuu, was entombed ...\nKreeeeen! Kreeeeen!	Quando a grande nave dos sábios, Huuuu, foi sepultada ...\nKreeeeen! Kreeeeen!
+Heat me, o sun.	Aquece-me, ó sol.
+r:^It\ all\ happened\ so\ suddenly\.\ (.*?)'s\ troops\ abducted\ the\ cafe\ owner\.\ Without\ coffee\ we'll\ be\ defenseless\ against\ spores\.$	Foi tudo tão de repente. As tropas de $1 sequestraram o dono do café. Sem café, ficaremos indefesos contra os esporos.
+Lost airships can be resummoned at the island northeast of New Muldul, reachable via air-dashing. You passed it on the way to Viewax's edifice.	Aeronaves perdidas podem ser reinvocadas na ilha a nordeste de New Muldul, alcançável com o impulso aéreo. Você passou por ela no caminho pro edifício de Viewax.
+Glove lathing. Burrito synthesis. All starts with hylethems. Find a rich vein, translates to a lotta bones. Lotta bones.	Torneamento de luvas. Síntese de burrito. Tudo começa com hylethems. Achou um veio rico, vira um monte de ossos. Monte de ossos.
+- WORM: OFFLINE\n- SHIELD STATUS: DEACTIVATED\n- CONTACT TECHNICIAN	- VERME: OFFLINE\n- STATUS DO ESCUDO: DESATIVADO\n- CONTATE O TÉCNICO
+r:^\-\ WORM:\ 100(.*?)\n\-\ SHIELD\ STATUS:\ ACTIVE$	- VERME: 100$1\n- STATUS DO ESCUDO: ATIVO
+Are you here to maintain the worm? It’s just down the ladder.	Veio fazer a manutenção do verme? É só descer a escada.
+Uh, is it supposed to be doing that?	Hã, era pra ele estar fazendo isso?
+All finished down there? Thanks!	Terminou tudo lá embaixo? Valeu!
+I don’t suppose you saw the patrol out there? They’re a bit late.	Por acaso você não viu a patrulha lá fora? Estão meio atrasados.
+r:^While\ airborne,\ hold\ the\ jump\ button\ to\ slow\ your\ descent\.\nSuch\ the\ is\ the\ utlity\ of\ this\ (.*?)\.$	No ar, segure o botão de pulo para desacelerar a queda.\nTal é a utilidade deste $1.
+The king is, uh, not in at the moment, I'm afraid. Oh, feel free to go in, though.	O rei, hã, não está no momento, infelizmente. Ah, mas fique à vontade pra entrar.
+Tokens from the three sages are needed to power on the TV.	São necessários tokens dos três sábios para ligar a TV.
+The surviving sages hid themselves, one in Viewax's edifice, another under the fortress at Foglast, and a third in those halls which recently held this ship.	Os sábios sobreviventes se esconderam: um no edifício de Viewax, outro sob a fortaleza de Foglast, e um terceiro nos salões que até pouco tempo abrigavam esta nave.
+It was hoped that the terrible power of Bombogenesis would never again be needed. Alas.	Esperava-se que o terrível poder de Bombogenesis nunca mais fosse necessário. Ai de nós.
+A certain preparatory gesture is needed to bring out the potential of BOMBOGENESIS.	É preciso um certo gesto preparatório para despertar o potencial de BOMBOGENESIS.
+*blub blub* Have you come to witness the reconstitution? What a time to be alive. *blub blub*	*blub blub* Vieram testemunhar a reconstituição? Que época pra se estar vivo. *blub blub*
+*blub blub* you're too late... the ritual cannot be stopped... *blub blub*	*blub blub* vocês chegaram tarde demais... o ritual não pode ser detido... *blub blub*
+*blub blub* Nourished by a steady diet of poolwine, even the most belligerent Wayne Larva may be transformed into a harmless Warpo.	*blub blub* Nutrida por uma dieta constante de poolwine, até a mais beligerante Larva de Wayne pode ser transformada num Warpo inofensivo.
+*blub blub* Crowned thusly, poolman will grow into a more potent form. Another of Odozeir’s preparations for the reconstitution.	*blub blub* Assim coroado, o homem-poça crescerá até uma forma mais potente. Mais um dos preparativos de Odozeir para a reconstituição.
+The door appears to be obstructed.	A porta parece estar obstruída.
+This is not a passage.	Isto não é uma passagem.
+A fountain blocks the hole.	Uma fonte bloqueia o buraco.
+Welcome, pilgrims. The monitor is just up these stairs.	Bem-vindos, peregrinos. O monitor fica logo no alto desta escada.
+CHARGE is no mere POWER booster. Those who wield it may find their most familiar gestures granted unique enhancements.	CARGA não é um mero reforço de PODER. Quem a empunha pode descobrir que seus gestos mais familiares ganham aprimoramentos únicos.
+The sages great broadcast towers boosted their POWER tenfold. Those magnificent spires were brought down in the Crisping of Amulom, and the ANTENNAS were scattered across the land.	As grandes torres de transmissão dos sábios multiplicavam seu PODER por dez. Essas magníficas agulhas ruíram na Torração de Amulom, e as ANTENAS se espalharam pela terra.
+The real first monitor was of course lost in the Accretion. But via ANTENNAS we approach its wave once again.	O verdadeiro primeiro monitor, é claro, se perdeu na Acreção. Mas, por meio das ANTENAS, nos aproximamos de sua onda mais uma vez.
+Those who possess Pneumatophore may cross the sea, north, to Viewax's edifice.	Quem possui o Pneumatophore pode atravessar o mar, ao norte, até o edifício de Viewax.
+I've worked as a calthemite motivator, a sympathetic jumper, and a contract extruder. Seems I've finally settled on juice ranching.	Já trabalhei como motivador de calthemitas, saltador solidário e extrusor terceirizado. Parece que finalmente sosseguei no rancho de suco.
+Feel the frequency? I expect this one'll be ready soon.	Sente a frequência? Acho que esse aqui fica pronto logo.
+A lot of folk nowadays don't even know where juice comes from!	Muita gente hoje em dia nem sabe de onde vem o suco!
+If the holes aren't the right depth the pods will fail.	Se os buracos não tiverem a profundidade certa, os casulos vão falhar.
+r:^I\ perceive\ now\ that\ I\ was\ irresistably\ compelled\ by\ (.*?)'s\ terrible\ power\.$	Agora percebo que fui irresistivelmente compelido pelo terrível poder de $1.
+Wayne, you did as well as any of us could've hoped. Maybe someday you'll be Old Wayne.	Wayne, você se saiu tão bem quanto qualquer um de nós poderia esperar. Quem sabe um dia você vira o Velho Wayne.
+Proceed to the platform when you're ready for the lift.	Siga até a plataforma quando estiver pronto para o elevador.
+Freed from the Hylemxylem's influence, the people will surely be restored to their natural forms.	Livres da influência do Hylemxylem, as pessoas certamente voltarão às suas formas naturais.
+Impossible. Hylemxylem, annihilated. But I will gather my strength... and a new force shall rise. Larthulvool, Or perhaps... Trellebozur.	Impossível. Hylemxylem, aniquilado. Mas reunirei minhas forças... e uma nova potência há de se erguer. Larthulvool, ou talvez... Trellebozur.
+None may enter the treasure room, so long as I remain here.	Ninguém entra na sala do tesouro enquanto eu estiver aqui.
+Hey, I'm using this one, find your own.	Ei, tô usando essa, arruma a sua.
+These Wayne Larvas have just emerged. They'll be sent on to the house when their carapaces harden up.	Essas Larvas de Wayne acabaram de emergir. Vão ser mandadas pra casa quando as carapaças endurecerem.
+Machine's up the stairs. Warp pool's past that. Welcome to the Afterlife. 	A máquina fica no alto da escada. A poça de warp, logo depois. Bem-vindo ao Além. 
+Clean means respite from bad statuses, for a little while. Please go ahead.	Limpo significa uma trégua dos status ruins, por um tempinho. Pode ir.
+This TV is out of order.	Esta TV está com defeito.
+Nodular extrusion required massive catabolism. We hope to see some examples in the subterrain.	A extrusão nodular exigiu catabolismo massivo. Esperamos ver alguns exemplos no subterrâneo.
+Five more kilometers should do it.  Judging from the size of the herd, I'm guessing Pre-Accretion.	Mais cinco quilômetros devem bastar.  Pelo tamanho da manada, eu chutaria Pré-Acreção.
+The pods will fail if the holes aren't the right depth.	Os casulos vão falhar se os buracos não tiverem a profundidade certa.
+We get the juice beasts from a foreign supplier. I saw a new egg was brought to the house a little while ago.	A gente recebe as feras-de-suco de um fornecedor estrangeiro. Vi que trouxeram um ovo novo pra casa faz pouco tempo.
+Juice ranching's hard work but it's honest work.	Rancho de suco é trabalho duro, mas é trabalho honesto.
+Press any button or move an axis on the controller you would like to use.	Pressione qualquer botão ou mova um eixo no controle que você quer usar.
+{0} is already assigned to {1}. Do you want to assign this controller to {2} instead?	{0} já está atribuído a {1}. Deseja atribuir este controle a {2}?
+First center or zero all sticks and axes and press any button or wait for the timer to finish.	Primeiro centralize ou zere todos os analógicos e eixos e pressione qualquer botão ou espere o timer acabar.
+Now press a button or move an axis to assign it to {0}.	Agora pressione um botão ou mova um eixo para atribuí-lo a {0}.
+Now move an axis to assign it to {0}.	Agora mova um eixo para atribuí-lo a {0}.
+Press a key to assign it to {0}. Modifier keys may also be used. To assign a modifier key alone, hold it down for 1 second.	Pressione uma tecla para atribuí-la a {0}. Teclas modificadoras também podem ser usadas. Para atribuir só uma tecla modificadora, segure-a por 1 segundo.
+Press a mouse button or move an axis to assign it to {0}.	Pressione um botão do mouse ou mova um eixo para atribuí-lo a {0}.
+Move an axis to assign it to {0}.	Mova um eixo para atribuí-lo a {0}.
+{0} is already in use cannot be replaced.	{0} já está em uso e não pode ser substituído.
+{0} is already in use. Do you want to replace it?	{0} já está em uso. Deseja substituí-lo?
+{0} is already in use. Do you want to replace it? You may also choose to add the assignment anyway.	{0} já está em uso. Deseja substituí-lo? Você também pode adicionar a atribuição mesmo assim.
+The mouse is already assigned to {0}. Do you want to assign the mouse to {1} instead?	O mouse já está atribuído a {0}. Deseja atribuir o mouse a {1}?
+Center or zero {0} and press any button or wait for the timer to finish.	Centralize ou zere {0} e pressione qualquer botão ou espere o timer acabar.
+Move {0} through its entire range then press any button or wait for the timer to finish.	Mova {0} por todo o seu alcance e pressione qualquer botão ou espere o timer acabar.
+Restore Defaults	Restaurar Padrões
+This will restore the default input configuration. Are you sure you want to do this?	Isso vai restaurar a configuração padrão dos controles. Tem certeza de que deseja fazer isso?
+This will restore the default input configuration for all players. Are you sure you want to do this?	Isso vai restaurar a configuração padrão dos controles para todos os jogadores. Tem certeza de que deseja fazer isso?
+Assign Controller	Atribuir Controle
+Assigned Controllers:	Controles Atribuídos:
+D-Pad Up	D-Pad Cima
+D-Pad Right	D-Pad Direita
+D-Pad Down	D-Pad Baixo
+D-Pad Left	D-Pad Esquerda
+Left Stick X	Analógico Esq. X
+Left Stick Y	Analógico Esq. Y
+Right Stick X	Analógico Dir. X
+Right Stick Y	Analógico Dir. Y
+Left Stick Button	Botão Analógico Esq.
+Right Stick Button	Botão Analógico Dir.
+Left Trigger	Gatilho Esquerdo
+Right Trigger	Gatilho Direito
+Left Shoulder	Ombro Esquerdo
+Right Shoulder	Ombro Direito
+Up Arrow	Seta p/ Cima
+Right Arrow	Seta Direita
+Down Arrow	Seta p/ Baixo
+Left Arrow	Seta Esquerda
+Done	Concluído
+Calibrate	Calibrar
+Actions	Ações
+Keyboard	Teclado
+Controller	Controle
+Space	Espaço
+Return	Enter
+Replace	Substituir
+Add	Adicionar
+Swap	Trocar
+Left Mouse Button	Botão Esquerdo do Mouse
+Right Mouse Button	Botão Direito do Mouse
+Mouse Wheel	Roda do Mouse
+r:^(\s*)POWER(\s+)(\S+)$	$1PODER$2$3
+r:^(\s*)SPEED(\s+)(\S+)$	$1VELOCIDADE$2$3
+r:^(\d+) Bones$	$1 Ossos
+r:^You have(\s+)(\d+)\n\nYou have (\d+) (.+)\.$	Você tem$1$2\n\nVocê tem $3 $4.
+Loading	Carregando
+NEW	NOVO
+LOAD	CARREGAR
+INPUT	CONTROLES
+EXIT	SAIR
